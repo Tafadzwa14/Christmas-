@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143d34">
+  <meta name="description" content="Christmas with the Chiris: a Christmas Braai in Deanside, Melbourne on 25 December 2026.">
+  <title>Christmas with the Chiris · 25 December 2026</title>
+  <style>
+    :root { color-scheme: light; --pine:#143d34; --pine-deep:#0c2b25; --red:#a52e32; --gold:#d6a645; --cream:#fbf8f0; --ink:#20342e; --muted:#5d6b63; --line:#d9dfd5; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--cream); color:var(--ink); font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:inherit; }
+    a:focus-visible { outline:3px solid var(--gold); outline-offset:4px; border-radius:3px; }
+    button:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+    .read-progress { position:fixed; z-index:20; inset:0 auto auto 0; width:0; height:4px; background:linear-gradient(90deg,var(--gold),#f5dd91); box-shadow:0 0 12px #f5dd9180; pointer-events:none; }
+    .hero { position:relative; overflow:hidden; color:#fff; background:var(--pine); border-bottom:6px solid var(--gold); }
+    .hero::before, .hero::after { position:absolute; font-family:Georgia,serif; opacity:.11; line-height:1; pointer-events:none; }
+    .hero::before { content:"♠"; font-size:24rem; top:-8rem; right:-3rem; transform:rotate(-18deg); }
+    .hero::after { content:"✦"; color:var(--gold); font-size:17rem; bottom:-8rem; left:-4rem; }
+    .wrap { width:min(100% - 2rem, 980px); margin-inline:auto; }
+    .hero-inner { position:relative; padding:3.5rem 230px 3rem 0; }
+    .hero-inner::after { content:"✦  ✧  ✦"; position:absolute; top:1.1rem; right:1rem; color:#f7d984; letter-spacing:1.15rem; opacity:.7; animation:twinkle 3.5s ease-in-out infinite alternate; }
+    .card-fan { position:absolute; right:1rem; bottom:1.8rem; width:190px; height:158px; pointer-events:none; }
+    .playing-card { position:absolute; display:flex; flex-direction:column; justify-content:space-between; width:106px; height:148px; padding:.45rem .65rem; border:2px solid #fff; border-radius:11px; background:#fffdf8; color:var(--pine); box-shadow:0 10px 20px #061b1650; font-family:Georgia,serif; font-size:1.3rem; font-weight:800; line-height:1; transform-origin:bottom center; }
+    .playing-card span:last-child { align-self:flex-end; transform:rotate(180deg); }
+    .playing-card:nth-child(1) { left:0; top:9px; transform:rotate(-20deg); animation:deal-left .7s both, float-left 4.5s ease-in-out .7s infinite; }
+    .playing-card:nth-child(2) { left:43px; top:0; color:var(--red); transform:rotate(0); animation:deal-middle .8s both, float-middle 5s ease-in-out .8s infinite; }
+    .playing-card:nth-child(3) { right:0; top:9px; transform:rotate(20deg); animation:deal-right .9s both, float-right 4.8s ease-in-out .9s infinite; }
+    .playing-card .centre { align-self:center; font-size:2.4rem; line-height:1; }
+    .playing-card.joker .centre { color:var(--gold); font-size:2.1rem; }
+    .eyebrow { margin:0 0 .75rem; color:#f4d99d; font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+    h1, h2 { font-family:Georgia,"Times New Roman",serif; line-height:1.15; }
+    h1 { margin:0; max-width:760px; font-size:clamp(2.5rem,7vw,5rem); letter-spacing:-.035em; }
+    .subtitle { margin:.75rem 0 1.5rem; font-size:clamp(1.08rem,2.3vw,1.3rem); color:#e0ece4; }
+    .gift-range { display:inline-flex; flex-wrap:wrap; align-items:center; gap:.4rem .8rem; padding:.8rem 1.05rem; border:1px solid #e9c676; border-radius:12px; background:#fff9e8; color:var(--pine-deep); box-shadow:0 8px 24px #071a1430; }
+    .gift-range strong { font-size:1.28rem; line-height:1.2; white-space:nowrap; }
+    .gift-range span { font-size:.9rem; font-weight:650; }
+    .hero-copy { max-width:650px; margin:1.1rem 0 1.3rem; color:#e8f1e9; font-size:1.02rem; }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:.65rem; margin:1.1rem 0; }
+    .hero-actions a { display:inline-flex; align-items:center; min-height:44px; padding:.5rem 1rem; border:1px solid #e9c676; border-radius:9px; background:#fff9e8; color:var(--pine-deep); font-weight:800; text-decoration:none; transition:transform .2s,background .2s; }
+    .hero-actions a:hover { transform:translateY(-2px); background:#fff; }
+    .countdown { display:flex; flex-wrap:wrap; gap:.55rem; margin-top:1rem; }
+    .countdown div { min-width:64px; padding:.4rem .5rem; border:1px solid #ffffff4d; border-radius:9px; background:#ffffff17; text-align:center; }
+    .countdown strong { display:block; font-size:1.32rem; font-variant-numeric:tabular-nums; line-height:1.1; }
+    .countdown span { font-size:.66rem; letter-spacing:.07em; text-transform:uppercase; color:#f1e5c5; }
+    .countdown-label { margin:.9rem 0 .2rem; color:#f1e5c5; font-size:.72rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+    main { padding-bottom:4rem; }
+    .intro { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-top:2rem; }
+    .panel, .rule-section { background:#fff; border:1px solid var(--line); border-radius:18px; box-shadow:0 8px 30px #183d3010; }
+    .panel { padding:1.35rem 1.5rem; }
+    .panel h2 { font-size:1.3rem; margin:0 0 .6rem; }
+    .panel p { margin:0; }
+    .panel ul { margin:.35rem 0 0; padding-left:1.25rem; }
+    .panel li + li { margin-top:.25rem; }
+    .event-card { margin-top:1rem; padding:1.5rem; background:#fff; border:1px solid var(--line); border-radius:18px; box-shadow:0 8px 30px #183d3010; scroll-margin-top:1rem; }
+    .event-card h2 { margin:0 0 .7rem; font-size:clamp(1.5rem,3vw,2rem); }
+    .event-card h3 { margin:1rem 0 .35rem; font:700 1.1rem Georgia,serif; }
+    .details-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem; }
+    .detail { padding:1rem; border-radius:12px; background:#f2f6ef; }
+    .detail small { display:block; color:var(--muted); font-size:.7rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+    .detail strong { display:block; margin-top:.25rem; line-height:1.35; }
+    .feature-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+    .feature { padding:1.1rem; border:1px solid var(--line); border-radius:12px; background:#fdfcf8; }
+    .feature .icon { display:block; font-size:1.8rem; line-height:1; }
+    .feature h3 { margin:.55rem 0 .3rem; }
+    .feature p { margin:0; }
+    .eyebrow-dark { margin:0 0 .4rem; color:var(--red); font-size:.72rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+    .timeline { list-style:none; margin:0; padding:0; border-left:2px solid #d6a645; }
+    .timeline li { position:relative; margin:0 0 0 1.1rem; padding:.25rem 0 .85rem .5rem; }
+    .timeline li::before { content:""; position:absolute; left:-1.55rem; top:.65rem; width:.7rem; height:.7rem; border-radius:50%; background:var(--red); border:2px solid #fff; }
+    .timeline li + li { margin-top:0; }
+    .muted { color:var(--muted); }
+    .faq details { border-top:1px solid var(--line); padding:.85rem 0; }
+    .faq summary { cursor:pointer; font-weight:750; }
+    .faq details p { margin:.45rem 0 0; }
+    .game-title { margin:2.3rem 0 1rem; scroll-margin-top:1rem; }
+    .game-title h2 { font-size:clamp(2rem,4vw,3rem); margin:0; }
+    .game-title p { max-width:720px; }
+    .jump { margin:2.5rem 0 1.25rem; }
+    .jump-label { color:var(--muted); margin:0 0 .65rem; font-size:.78rem; font-weight:800; letter-spacing:.11em; text-transform:uppercase; }
+    .jump-links { display:flex; flex-wrap:wrap; gap:.55rem; }
+    .jump-links a { display:inline-block; padding:.45rem .8rem; border:1px solid #becfc3; border-radius:999px; background:#fff; color:var(--pine); font-size:.9rem; font-weight:700; text-decoration:none; }
+    .jump-links a:hover, .jump-links a.is-active { background:#eaf2eb; border-color:var(--pine); }
+    .jump-links a { transition:background .2s, border-color .2s, transform .2s; }
+    .jump-links a:hover { transform:translateY(-2px); }
+    .rule-section { margin-top:1rem; padding:1.65rem clamp(1.15rem,4vw,2.5rem); scroll-margin-top:1rem; transition:box-shadow .25s, border-color .25s; }
+    .rule-section:target { border-color:var(--gold); box-shadow:0 0 0 3px #d6a64530,0 8px 30px #183d3010; }
+    .section-head { display:flex; align-items:flex-start; gap:.8rem; margin-bottom:1rem; }
+    .number { display:grid; place-items:center; flex:none; width:2rem; height:2rem; margin-top:.15rem; border-radius:50%; background:var(--red); color:#fff; font:700 1rem Georgia,serif; }
+    .section-head h2 { margin:0; font-size:clamp(1.55rem,3vw,2rem); }
+    p { margin:.7rem 0; }
+    ol, ul { padding-left:1.4rem; margin:.7rem 0 0; }
+    li { padding-left:.15rem; }
+    li + li { margin-top:.65rem; }
+    strong { font-weight:750; }
+    .note { margin:1.2rem 0 0; padding:.95rem 1.1rem; border-left:4px solid var(--gold); border-radius:0 10px 10px 0; background:#fcf6e8; }
+    .table-wrap { width:100%; overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+    th, td { padding:.62rem .8rem; border-bottom:1px solid var(--line); text-align:left; }
+    th { background:#edf3ed; color:var(--pine-deep); font-size:.85rem; letter-spacing:.02em; }
+    th:last-child, td:last-child { text-align:right; white-space:nowrap; }
+    tr:last-child td { border-bottom:0; }
+    tbody tr:nth-child(even) { background:#fafbf8; }
+    .score-helper { margin-top:1.4rem; padding:1.1rem; border:1px solid #c8d9cb; border-radius:14px; background:#f0f6ef; }
+    .score-helper-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.5rem 1rem; margin-bottom:.8rem; }
+    .score-helper h3 { margin:0; font:700 1.1rem Georgia,serif; }
+    .score-helper p { margin:.2rem 0 0; color:var(--muted); font-size:.88rem; }
+    .score-total { min-width:100px; padding:.4rem .8rem; border-radius:10px; background:var(--pine); color:#fff; text-align:center; font-size:1.4rem; font-weight:800; font-variant-numeric:tabular-nums; }
+    .score-total small { display:block; font-size:.62rem; letter-spacing:.1em; text-transform:uppercase; line-height:1.3; }
+    .score-buttons { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.5rem; }
+    .score-buttons button, .score-actions button { min-height:44px; padding:.48rem .3rem; border:1px solid #bbd0bf; border-radius:9px; background:#fff; color:var(--pine-deep); font:700 .86rem/1.25 system-ui,sans-serif; cursor:pointer; transition:transform .16s,background .16s,box-shadow .16s; }
+    .score-buttons button:hover, .score-actions button:hover { transform:translateY(-2px); background:#fff9e8; box-shadow:0 3px 9px #143d3420; }
+    .score-buttons button:active, .score-actions button:active { transform:scale(.96); }
+    .score-buttons button span { display:block; color:var(--muted); font-size:.72rem; font-weight:500; }
+    .score-actions { display:flex; gap:.5rem; margin-top:.65rem; }
+    .score-actions button { padding-inline:.8rem; }
+    .score-actions button:disabled { opacity:.5; cursor:not-allowed; transform:none; box-shadow:none; }
+    .rank { padding:.85rem 1rem; margin:1rem 0; border-radius:10px; background:#edf3ed; font-weight:700; line-height:1.8; }
+    .example { margin-top:1.3rem; padding:1rem 1.15rem; border-radius:12px; background:#f9edf0; border:1px solid #eacfd3; }
+    .example p { margin:.25rem 0 0; }
+    .finish { color:var(--pine-deep); font-size:1.12rem; font-weight:800; }
+    footer { padding:1rem 0 2rem; color:var(--muted); text-align:center; font-size:.84rem; }
+    @keyframes deal-left { from { opacity:0; transform:translateY(30px) rotate(-45deg); } to { opacity:1; transform:rotate(-20deg); } }
+    @keyframes deal-middle { from { opacity:0; transform:translateY(35px) rotate(-15deg); } to { opacity:1; transform:rotate(0); } }
+    @keyframes deal-right { from { opacity:0; transform:translateY(30px) rotate(45deg); } to { opacity:1; transform:rotate(20deg); } }
+    @keyframes float-left { 50% { transform:translateY(-5px) rotate(-18deg); } }
+    @keyframes float-middle { 50% { transform:translateY(-8px) rotate(1deg); } }
+    @keyframes float-right { 50% { transform:translateY(-6px) rotate(18deg); } }
+    @keyframes twinkle { to { opacity:.25; transform:translateY(4px); } }
+    @media (max-width:650px) { .hero-inner { padding:2.7rem 0 8.5rem; } .card-fan { right:calc(50% - 95px); bottom:.4rem; transform:scale(.75); transform-origin:bottom center; } .hero-inner::after { right:-.5rem; } .intro,.feature-grid { grid-template-columns:1fr; gap:.8rem; margin-top:1rem; } .details-grid { grid-template-columns:1fr 1fr; } .panel,.event-card { padding:1.1rem 1.2rem; } .jump { margin-top:2rem; } .rule-section { padding:1.3rem 1.1rem; } .section-head { gap:.65rem; } .number { width:1.8rem; height:1.8rem; } th,td { padding:.55rem .5rem; } .score-buttons { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+    @media (max-width:390px) { .details-grid { grid-template-columns:1fr; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; } }
+  </style>
+</head>
+<body>
+  <div class="read-progress" aria-hidden="true"></div>
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Friday 25 December 2026 · Deanside, Melbourne</p>
+      <h1>Christmas with the Chiris</h1>
+      <p class="subtitle">Good food. Great company. Festive vibes.</p>
+      <p class="hero-copy">Join us for a Christmas Braai filled with delicious food, laughter, games, music and a little friendly competition. We can't wait to celebrate with you!</p>
+      <div class="hero-actions"><a href="#event-details">Explore the day ↓</a><a href="#games">See the games ♠</a></div>
+      <div class="gift-range"><strong>AUD $50–$100</strong><span>Secret Santa gift range, per participant</span></div>
+      <p class="countdown-label">Christmas starts in</p>
+      <div class="countdown" id="countdown" aria-label="Countdown to Christmas at 2:30 PM Melbourne time"><div><strong id="days">–</strong><span>Days</span></div><div><strong id="hours">–</strong><span>Hours</span></div><div><strong id="minutes">–</strong><span>Minutes</span></div><div><strong id="seconds">–</strong><span>Seconds</span></div></div>
+      <div class="card-fan" aria-hidden="true">
+        <div class="playing-card"><span>A♠</span><span class="centre">♠</span><span>A♠</span></div>
+        <div class="playing-card"><span>8♥</span><span class="centre">♥</span><span>8♥</span></div>
+        <div class="playing-card joker"><span>J</span><span class="centre">✦</span><span>J</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="jump" aria-label="Explore the website"><p class="jump-label">Find your way</p><div class="jump-links"><a href="#event-details">Details</a><a href="#food">Food &amp; drinks</a><a href="#secret-santa">Secret Santa</a><a href="#schedule">The day</a><a href="#music-photos">Music &amp; photos</a><a href="#faqs">FAQs</a><a href="#games">Games &amp; rules</a></div></nav>
+    <div class="intro">
+      <div class="panel">
+        <h2>You're invited</h2>
+        <p>Come dressed comfortably. Bring your favourite drink, some meat or a dessert, and a wrapped gift if you're joining Secret Santa. Get ready to eat, play, pick, steal and make memories together.</p>
+      </div>
+      <div class="panel">
+        <h2>A note from us</h2>
+        <p>Good food is even better when we share it. Let us know what you plan to bring so we can enjoy a bit of everything.</p>
+        <p>With love,<br><strong>Taffie &amp; Tapiwa</strong></p>
+      </div>
+    </div>
+
+    <section class="event-card" id="event-details" aria-labelledby="event-details-title">
+      <p class="eyebrow-dark">The essentials</p><h2 id="event-details-title">The details</h2>
+      <div class="details-grid">
+        <div class="detail"><small>When</small><strong>Friday, 25 December 2026<br>2:30 PM AEDT</strong></div>
+        <div class="detail"><small>Where</small><strong>Chiri Residence<br>Deanside, Melbourne</strong></div>
+        <div class="detail"><small>Theme</small><strong>Christmas Braai</strong></div>
+        <div class="detail"><small>Dress</small><strong>Comfortable &amp; relaxed</strong></div>
+        <div class="detail"><small>Food</small><strong>Bring meat or a dessert</strong></div>
+        <div class="detail"><small>Drinks</small><strong>Bring your favourite drink</strong></div>
+      </div>
+      <p class="muted">The exact address will be shared privately by the hosts.</p>
+    </section>
+
+    <section class="event-card" id="food" aria-labelledby="food-title">
+      <p class="eyebrow-dark">Around the table</p><h2 id="food-title">Food &amp; drinks</h2>
+      <div class="feature-grid">
+        <div class="feature"><span class="icon" aria-hidden="true">♨</span><h3>Something for the braai</h3><p>Bring meat to share. Beef, chicken, pork, sausages or another favourite are all welcome.</p></div>
+        <div class="feature"><span class="icon" aria-hidden="true">✦</span><h3>Or something sweet</h3><p>A cake, pudding or other dessert is just as welcome. Bring your favourite drink too.</p></div>
+      </div>
+      <p class="note">Please tell the hosts what you're bringing so we can avoid too much of the same thing.</p>
+    </section>
+
+    <section class="event-card" id="secret-santa" aria-labelledby="secret-santa-title">
+      <p class="eyebrow-dark">Pick, steal, smile</p><h2 id="secret-santa-title">Secret Santa</h2>
+      <p>If you're participating, bring <strong>one wrapped, unlabelled gift worth AUD $50–$100</strong>. Gifts go in one pile, then the games decide the order. You'll pick or steal an opened gift instead of buying for a named person.</p>
+      <p><a href="#games">Read the full game rules ↓</a></p>
+    </section>
+
+    <section class="event-card" id="schedule" aria-labelledby="schedule-title">
+      <p class="eyebrow-dark">A relaxed day</p><h2 id="schedule-title">The day at a glance</h2>
+      <p>Only the start time is set. We'll let the rest of the day unfold together.</p>
+      <ul class="timeline">
+        <li><strong>2:30 PM · Come on in</strong><br>Arrivals, welcome drinks and gift drop-off.</li>
+        <li><strong>Later · Braai &amp; catch-ups</strong><br>Food, music and time together.</li>
+        <li><strong>When we're ready · Games</strong><br>Crazy Eights, Bad Santa and friendly competition.</li>
+        <li><strong>As the day goes on · Dessert &amp; photos</strong><br>A little more of everything we came for.</li>
+      </ul>
+      <p class="muted">This is a flexible sequence, not a fixed timetable.</p>
+    </section>
+
+    <section class="event-card" id="music-photos" aria-labelledby="music-photos-title">
+      <p class="eyebrow-dark">The atmosphere</p><h2 id="music-photos-title">Music &amp; memories</h2>
+      <p>Expect music, laughter and plenty of photo moments. Playlist and photo-sharing details will come from the hosts privately.</p>
+    </section>
+
+    <section class="event-card faq" id="faqs" aria-labelledby="faqs-title">
+      <p class="eyebrow-dark">Good to know</p><h2 id="faqs-title">FAQs</h2>
+      <details><summary>What should I wear?</summary><p>Comfortable, relaxed clothes so you can enjoy the day.</p></details>
+      <details><summary>What should I bring?</summary><p>Meat or a dessert, your favourite drink, and a wrapped gift if you're participating in Secret Santa.</p></details>
+      <details><summary>How much should the gift cost?</summary><p>Between AUD $50 and $100 per participating person.</p></details>
+      <details><summary>When does Christmas start?</summary><p>2:30 PM on Friday, 25 December 2026 (Melbourne time, AEDT).</p></details>
+      <details><summary>Where is it?</summary><p>The Chiri Residence in Deanside. The exact address will be shared privately by the hosts.</p></details>
+    </section>
+
+    <div class="game-title" id="games"><p class="eyebrow-dark">A little friendly competition</p><h2>Crazy Eights × Bad Santa</h2><p>One round of Crazy Eights sets the gift order. Then open, steal or defend a gift. Keep these rules handy at the table.</p></div>
+    <div class="intro">
+      <div class="panel"><h2>Gift game setup</h2><p>Put all wrapped gifts in one pile. Set aside one bonus Joker and something to mark a locked gift.</p></div>
+      <div class="panel"><h2>Two decks</h2><p>Use one deck <strong>with Jokers</strong> for Crazy Eights and a separate deck <strong>without Jokers</strong> for negotiation and tiebreakers.</p></div>
+    </div>
+
+    <nav class="jump" aria-label="Jump to rules">
+      <p class="jump-label">Jump to a rule</p>
+      <div class="jump-links">
+        <a href="#turn-order">Turn order</a>
+        <a href="#house-scoring">House scoring</a>
+        <a href="#negotiation-cards">Negotiation cards</a>
+        <a href="#stealing-defending">Stealing &amp; defending</a>
+        <a href="#game-end">How it ends</a>
+      </div>
+    </nav>
+
+    <section class="rule-section" id="turn-order" aria-labelledby="turn-order-title">
+      <div class="section-head"><span class="number" aria-hidden="true">1</span><h2 id="turn-order-title">Turn order</h2></div>
+      <ol>
+        <li>Play one round of Crazy Eights using the house rules. The first player to empty their hand wins, <strong>goes first in Bad Santa</strong>, and receives the <strong>bonus Joker</strong>.</li>
+        <li>Everyone else totals the cards left in their hand using the house scores below. Order these players from <strong>lowest total to highest</strong>. The highest total goes last.</li>
+        <li>If totals tie, each tied player draws a tiebreaker from the separate deck. Compare <strong>ranks, not points</strong>: higher rank goes later. Redraw among anyone still tied. Ace is high, 2 is low, and there are no Jokers.</li>
+      </ol>
+    </section>
+
+    <section class="rule-section" id="house-scoring" aria-labelledby="house-scoring-title">
+      <div class="section-head"><span class="number" aria-hidden="true">2</span><h2 id="house-scoring-title">House scoring</h2></div>
+      <p>Count only the cards left in your Crazy Eights hand.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Card</th><th scope="col">Points</th></tr></thead>
+          <tbody>
+            <tr><td>Ace of spades (A♠)</td><td>100</td></tr>
+            <tr><td>Joker</td><td>50</td></tr>
+            <tr><td>8</td><td>40</td></tr>
+            <tr><td>2</td><td>25</td></tr>
+            <tr><td>7</td><td>14</td></tr>
+            <tr><td>All other Aces</td><td>11 each</td></tr>
+            <tr><td>J, Q and K</td><td>10 each</td></tr>
+            <tr><td>3, 4, 5, 6, 9 and 10</td><td>Face value</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="score-helper" aria-label="Crazy Eights hand total helper">
+        <div class="score-helper-head">
+          <div><h3>Count your hand</h3><p>Tap each card left in your hand to add its points.</p></div>
+          <output class="score-total" id="score-total" aria-live="polite"><small>Total</small>0</output>
+        </div>
+        <div class="score-buttons" id="score-buttons">
+          <button type="button" data-points="100">A♠<span>100</span></button>
+          <button type="button" data-points="50">Joker<span>50</span></button>
+          <button type="button" data-points="40">8<span>40</span></button>
+          <button type="button" data-points="25">2<span>25</span></button>
+          <button type="button" data-points="14">7<span>14</span></button>
+          <button type="button" data-points="11">Other Ace<span>11</span></button>
+          <button type="button" data-points="10">J / Q / K<span>10</span></button>
+          <button type="button" data-points="3">3<span>3</span></button>
+          <button type="button" data-points="4">4<span>4</span></button>
+          <button type="button" data-points="5">5<span>5</span></button>
+          <button type="button" data-points="6">6<span>6</span></button>
+          <button type="button" data-points="9">9<span>9</span></button>
+          <button type="button" data-points="10">10<span>10</span></button>
+        </div>
+        <div class="score-actions"><button type="button" id="score-undo" disabled>Undo last</button><button type="button" id="score-reset" disabled>Reset</button></div>
+      </div>
+    </section>
+
+    <section class="rule-section" id="negotiation-cards" aria-labelledby="negotiation-cards-title">
+      <div class="section-head"><span class="number" aria-hidden="true">3</span><h2 id="negotiation-cards-title">Negotiation cards</h2></div>
+      <ul>
+        <li>Everyone, including the Crazy Eights winner, draws <strong>one regular negotiation card</strong> from the separate deck and keeps it secret.</li>
+        <li>Negotiation uses rank only. Suits and Crazy Eights point values do not matter.</li>
+      </ul>
+      <div class="rank" aria-label="Negotiation ranks from highest to lowest">A &gt; K &gt; Q &gt; J &gt; 10 &gt; 9 &gt; 8 &gt; 7 &gt; 6 &gt; 5 &gt; 4 &gt; 3 &gt; 2</div>
+      <ul>
+        <li>Each card can be used <strong>once</strong>, to steal <strong>or</strong> to defend. A played card is spent even if its player loses.</li>
+        <li>Without an unused card, you can still open a gift, but you cannot steal or defend.</li>
+        <li>The Crazy Eights winner may use both their regular card and the bonus Joker, <strong>in separate contests</strong>.</li>
+      </ul>
+    </section>
+
+    <section class="rule-section" id="stealing-defending" aria-labelledby="stealing-defending-title">
+      <div class="section-head"><span class="number" aria-hidden="true">4</span><h2 id="stealing-defending-title">Stealing &amp; defending</h2></div>
+      <ol>
+        <li><strong>Player 1 opens a wrapped gift.</strong> On later turns, the active player opens a wrapped gift or commits an unused card to challenge for an <strong>opened, unlocked</strong> gift.</li>
+        <li>If the holder defends with a regular card, reveal both regular cards together. Higher rank wins. If ranks tie, both players draw fresh tiebreaker cards and redraw if still tied. Both original cards are spent; tiebreakers do not become replacement negotiation cards.</li>
+        <li>If the holder cannot or chooses not to defend, the steal succeeds. The stealer still spends the card they committed.</li>
+        <li><strong>The bonus Joker is no contest.</strong> It can steal or defend. Whoever plays it gets or keeps the gift and <strong>locks it for the rest of the game</strong>. Mark that gift. If the stealer plays the Joker, the holder does not reveal or spend a card. If the holder defends with the Joker, the stealer’s committed card is still spent.</li>
+      </ol>
+      <div class="example"><strong>Example</strong><p>You challenge with a Queen and the holder defends with a 9. You win the gift, both regular cards are spent, and the former holder gets the next move. The Queen’s Crazy Eights score does not matter here.</p></div>
+    </section>
+
+    <section class="rule-section" id="game-end" aria-labelledby="game-end-title">
+      <div class="section-head"><span class="number" aria-hidden="true">5</span><h2 id="game-end-title">How the game ends</h2></div>
+      <ul>
+        <li>If your steal fails, open a wrapped gift.</li>
+        <li>If your gift is stolen, immediately open a wrapped gift or spend an unused card to challenge for a <strong>different</strong> unlocked gift. No immediate steal-backs.</li>
+        <li>Once someone opens a wrapped gift, advance to the next player in the original order.</li>
+      </ul>
+      <p class="note finish">The game ends when everyone has one gift. No final swap.</p>
+    </section>
+  </main>
+  <footer>Christmas at the Chiri Residence · With love, Taffie &amp; Tapiwa</footer>
+  <script>
+    const eventTime = new Date('2026-12-25T14:30:00+11:00').getTime();
+    const countdown = document.getElementById('countdown');
+    function updateCountdown() {
+      const remaining = Math.max(0, eventTime - Date.now());
+      if (remaining === 0) {
+        countdown.textContent = 'Merry Christmas! The celebration has begun.';
+        return;
+      }
+      const seconds = Math.floor(remaining / 1000);
+      document.getElementById('days').textContent = Math.floor(seconds / 86400);
+      document.getElementById('hours').textContent = String(Math.floor(seconds / 3600) % 24).padStart(2, '0');
+      document.getElementById('minutes').textContent = String(Math.floor(seconds / 60) % 60).padStart(2, '0');
+      document.getElementById('seconds').textContent = String(seconds % 60).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+    const progress = document.querySelector('.read-progress');
+    let progressScheduled = false;
+    function updateProgress() {
+      const maxScroll = document.documentElement.scrollHeight - innerHeight;
+      progress.style.width = `${maxScroll > 0 ? Math.min(100, scrollY / maxScroll * 100) : 100}%`;
+      progressScheduled = false;
+    }
+    addEventListener('scroll', () => {
+      if (!progressScheduled) { progressScheduled = true; requestAnimationFrame(updateProgress); }
+    }, { passive: true });
+    addEventListener('resize', updateProgress);
+    updateProgress();
+
+    const totalOutput = document.getElementById('score-total');
+    const undo = document.getElementById('score-undo');
+    const reset = document.getElementById('score-reset');
+    const entries = [];
+    function renderTotal() {
+      const total = entries.reduce((sum, points) => sum + points, 0);
+      totalOutput.innerHTML = `<small>Total</small>${total}`;
+      undo.disabled = reset.disabled = entries.length === 0;
+    }
+    document.getElementById('score-buttons').addEventListener('click', event => {
+      const button = event.target.closest('button[data-points]');
+      if (!button) return;
+      entries.push(Number(button.dataset.points));
+      renderTotal();
+    });
+    undo.addEventListener('click', () => { entries.pop(); renderTotal(); });
+    reset.addEventListener('click', () => { entries.length = 0; renderTotal(); });
+
+    const jumpLinks = [...document.querySelectorAll('.jump-links a')];
+    const sections = [...document.querySelectorAll('section[id], .game-title[id]')];
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(changes => {
+        for (const change of changes) {
+          if (!change.isIntersecting) continue;
+          for (const link of jumpLinks) {
+            const active = link.hash === `#${change.target.id}`;
+            link.classList.toggle('is-active', active);
+            if (active) link.setAttribute('aria-current', 'location');
+            else link.removeAttribute('aria-current');
+          }
+        }
+      }, { rootMargin: '-15% 0px -70% 0px' });
+      sections.forEach(section => observer.observe(section));
+    }
+  </script>
+</body>
+</html>
