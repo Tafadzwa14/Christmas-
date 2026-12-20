@@ -2,394 +2,601 @@
 <html lang="en-AU">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#143d34">
-  <meta name="description" content="Christmas with the Chiris: a Christmas Braai in Deanside, Melbourne on 25 December 2026.">
-  <title>Christmas with the Chiris · 25 December 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#102A23">
+  <meta name="description" content="Christmas with the Chiris: a Christmas braai at 20 Shadow Street, Deanside VIC 3336 on 25 December 2026. Bring your favourite drink to share.">
+  <title>Christmas with the Chiris | 25 December 2026</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23102A23%27/%3E%3Cpath d=%27M32 10l6.2 13.3 14.6 1.8-10.7 10 2.7 14.4L32 42.4l-12.8 7.1 2.7-14.4-10.7-10 14.6-1.8z%27 fill=%27%23D9B96E%27/%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Christmas with the Chiris">
+  <meta property="og:description" content="Friday 25 December 2026, 2:30 pm at 20 Shadow Street, Deanside. A Christmas braai with good food, music and Secret Santa.">
+  <script>
+    (function () {
+      var seen = false, replay = /[?&]intro\b/.test(location.search);
+      try { seen = localStorage.getItem('chiris-envelope-seen') === '1'; } catch (e) {}
+      var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if ((replay || !seen) && !still) document.documentElement.className += ' show-intro';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
-    :root { color-scheme: light; --pine:#143d34; --pine-deep:#0c2b25; --red:#a52e32; --gold:#d6a645; --cream:#fbf8f0; --ink:#20342e; --muted:#5d6b63; --line:#d9dfd5; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; background:var(--cream); color:var(--ink); font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
-    a { color:inherit; }
-    a:focus-visible { outline:3px solid var(--gold); outline-offset:4px; border-radius:3px; }
-    button:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
-    .read-progress { position:fixed; z-index:20; inset:0 auto auto 0; width:0; height:4px; background:linear-gradient(90deg,var(--gold),#f5dd91); box-shadow:0 0 12px #f5dd9180; pointer-events:none; }
-    .hero { position:relative; overflow:hidden; color:#fff; background:var(--pine); border-bottom:6px solid var(--gold); }
-    .hero::before, .hero::after { position:absolute; font-family:Georgia,serif; opacity:.11; line-height:1; pointer-events:none; }
-    .hero::before { content:"♠"; font-size:24rem; top:-8rem; right:-3rem; transform:rotate(-18deg); }
-    .hero::after { content:"✦"; color:var(--gold); font-size:17rem; bottom:-8rem; left:-4rem; }
-    .wrap { width:min(100% - 2rem, 980px); margin-inline:auto; }
-    .hero-inner { position:relative; padding:3.5rem 230px 3rem 0; }
-    .hero-inner::after { content:"✦  ✧  ✦"; position:absolute; top:1.1rem; right:1rem; color:#f7d984; letter-spacing:1.15rem; opacity:.7; animation:twinkle 3.5s ease-in-out infinite alternate; }
-    .card-fan { position:absolute; right:1rem; bottom:1.8rem; width:190px; height:158px; pointer-events:none; }
-    .playing-card { position:absolute; display:flex; flex-direction:column; justify-content:space-between; width:106px; height:148px; padding:.45rem .65rem; border:2px solid #fff; border-radius:11px; background:#fffdf8; color:var(--pine); box-shadow:0 10px 20px #061b1650; font-family:Georgia,serif; font-size:1.3rem; font-weight:800; line-height:1; transform-origin:bottom center; }
-    .playing-card span:last-child { align-self:flex-end; transform:rotate(180deg); }
-    .playing-card:nth-child(1) { left:0; top:9px; transform:rotate(-20deg); animation:deal-left .7s both, float-left 4.5s ease-in-out .7s infinite; }
-    .playing-card:nth-child(2) { left:43px; top:0; color:var(--red); transform:rotate(0); animation:deal-middle .8s both, float-middle 5s ease-in-out .8s infinite; }
-    .playing-card:nth-child(3) { right:0; top:9px; transform:rotate(20deg); animation:deal-right .9s both, float-right 4.8s ease-in-out .9s infinite; }
-    .playing-card .centre { align-self:center; font-size:2.4rem; line-height:1; }
-    .playing-card.joker .centre { color:var(--gold); font-size:2.1rem; }
-    .eyebrow { margin:0 0 .75rem; color:#f4d99d; font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
-    h1, h2 { font-family:Georgia,"Times New Roman",serif; line-height:1.15; }
-    h1 { margin:0; max-width:760px; font-size:clamp(2.5rem,7vw,5rem); letter-spacing:-.035em; }
-    .subtitle { margin:.75rem 0 1.5rem; font-size:clamp(1.08rem,2.3vw,1.3rem); color:#e0ece4; }
-    .gift-range { display:inline-flex; flex-wrap:wrap; align-items:center; gap:.4rem .8rem; padding:.8rem 1.05rem; border:1px solid #e9c676; border-radius:12px; background:#fff9e8; color:var(--pine-deep); box-shadow:0 8px 24px #071a1430; }
-    .gift-range strong { font-size:1.28rem; line-height:1.2; white-space:nowrap; }
-    .gift-range span { font-size:.9rem; font-weight:650; }
-    .hero-copy { max-width:650px; margin:1.1rem 0 1.3rem; color:#e8f1e9; font-size:1.02rem; }
-    .hero-actions { display:flex; flex-wrap:wrap; gap:.65rem; margin:1.1rem 0; }
-    .hero-actions a { display:inline-flex; align-items:center; min-height:44px; padding:.5rem 1rem; border:1px solid #e9c676; border-radius:9px; background:#fff9e8; color:var(--pine-deep); font-weight:800; text-decoration:none; transition:transform .2s,background .2s; }
-    .hero-actions a:hover { transform:translateY(-2px); background:#fff; }
-    .countdown { display:flex; flex-wrap:wrap; gap:.55rem; margin-top:1rem; }
-    .countdown div { min-width:64px; padding:.4rem .5rem; border:1px solid #ffffff4d; border-radius:9px; background:#ffffff17; text-align:center; }
-    .countdown strong { display:block; font-size:1.32rem; font-variant-numeric:tabular-nums; line-height:1.1; }
-    .countdown span { font-size:.66rem; letter-spacing:.07em; text-transform:uppercase; color:#f1e5c5; }
-    .countdown-label { margin:.9rem 0 .2rem; color:#f1e5c5; font-size:.72rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
-    main { padding-bottom:4rem; }
-    .intro { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-top:2rem; }
-    .panel, .rule-section { background:#fff; border:1px solid var(--line); border-radius:18px; box-shadow:0 8px 30px #183d3010; }
-    .panel { padding:1.35rem 1.5rem; }
-    .panel h2 { font-size:1.3rem; margin:0 0 .6rem; }
-    .panel p { margin:0; }
-    .panel ul { margin:.35rem 0 0; padding-left:1.25rem; }
-    .panel li + li { margin-top:.25rem; }
-    .event-card { margin-top:1rem; padding:1.5rem; background:#fff; border:1px solid var(--line); border-radius:18px; box-shadow:0 8px 30px #183d3010; scroll-margin-top:1rem; }
-    .event-card h2 { margin:0 0 .7rem; font-size:clamp(1.5rem,3vw,2rem); }
-    .event-card h3 { margin:1rem 0 .35rem; font:700 1.1rem Georgia,serif; }
-    .details-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem; }
-    .detail { padding:1rem; border-radius:12px; background:#f2f6ef; }
-    .detail small { display:block; color:var(--muted); font-size:.7rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
-    .detail strong { display:block; margin-top:.25rem; line-height:1.35; }
-    .feature-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
-    .feature { padding:1.1rem; border:1px solid var(--line); border-radius:12px; background:#fdfcf8; }
-    .feature .icon { display:block; font-size:1.8rem; line-height:1; }
-    .feature h3 { margin:.55rem 0 .3rem; }
-    .feature p { margin:0; }
-    .eyebrow-dark { margin:0 0 .4rem; color:var(--red); font-size:.72rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
-    .timeline { list-style:none; margin:0; padding:0; border-left:2px solid #d6a645; }
-    .timeline li { position:relative; margin:0 0 0 1.1rem; padding:.25rem 0 .85rem .5rem; }
-    .timeline li::before { content:""; position:absolute; left:-1.55rem; top:.65rem; width:.7rem; height:.7rem; border-radius:50%; background:var(--red); border:2px solid #fff; }
-    .timeline li + li { margin-top:0; }
-    .muted { color:var(--muted); }
-    .faq details { border-top:1px solid var(--line); padding:.85rem 0; }
-    .faq summary { cursor:pointer; font-weight:750; }
-    .faq details p { margin:.45rem 0 0; }
-    .game-title { margin:2.3rem 0 1rem; scroll-margin-top:1rem; }
-    .game-title h2 { font-size:clamp(2rem,4vw,3rem); margin:0; }
-    .game-title p { max-width:720px; }
-    .jump { margin:2.5rem 0 1.25rem; }
-    .jump-label { color:var(--muted); margin:0 0 .65rem; font-size:.78rem; font-weight:800; letter-spacing:.11em; text-transform:uppercase; }
-    .jump-links { display:flex; flex-wrap:wrap; gap:.55rem; }
-    .jump-links a { display:inline-block; padding:.45rem .8rem; border:1px solid #becfc3; border-radius:999px; background:#fff; color:var(--pine); font-size:.9rem; font-weight:700; text-decoration:none; }
-    .jump-links a:hover, .jump-links a.is-active { background:#eaf2eb; border-color:var(--pine); }
-    .jump-links a { transition:background .2s, border-color .2s, transform .2s; }
-    .jump-links a:hover { transform:translateY(-2px); }
-    .rule-section { margin-top:1rem; padding:1.65rem clamp(1.15rem,4vw,2.5rem); scroll-margin-top:1rem; transition:box-shadow .25s, border-color .25s; }
-    .rule-section:target { border-color:var(--gold); box-shadow:0 0 0 3px #d6a64530,0 8px 30px #183d3010; }
-    .section-head { display:flex; align-items:flex-start; gap:.8rem; margin-bottom:1rem; }
-    .number { display:grid; place-items:center; flex:none; width:2rem; height:2rem; margin-top:.15rem; border-radius:50%; background:var(--red); color:#fff; font:700 1rem Georgia,serif; }
-    .section-head h2 { margin:0; font-size:clamp(1.55rem,3vw,2rem); }
-    p { margin:.7rem 0; }
-    ol, ul { padding-left:1.4rem; margin:.7rem 0 0; }
-    li { padding-left:.15rem; }
-    li + li { margin-top:.65rem; }
-    strong { font-weight:750; }
-    .note { margin:1.2rem 0 0; padding:.95rem 1.1rem; border-left:4px solid var(--gold); border-radius:0 10px 10px 0; background:#fcf6e8; }
-    .table-wrap { width:100%; overflow-x:auto; }
-    table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
-    th, td { padding:.62rem .8rem; border-bottom:1px solid var(--line); text-align:left; }
-    th { background:#edf3ed; color:var(--pine-deep); font-size:.85rem; letter-spacing:.02em; }
-    th:last-child, td:last-child { text-align:right; white-space:nowrap; }
-    tr:last-child td { border-bottom:0; }
-    tbody tr:nth-child(even) { background:#fafbf8; }
-    .score-helper { margin-top:1.4rem; padding:1.1rem; border:1px solid #c8d9cb; border-radius:14px; background:#f0f6ef; }
-    .score-helper-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.5rem 1rem; margin-bottom:.8rem; }
-    .score-helper h3 { margin:0; font:700 1.1rem Georgia,serif; }
-    .score-helper p { margin:.2rem 0 0; color:var(--muted); font-size:.88rem; }
-    .score-total { min-width:100px; padding:.4rem .8rem; border-radius:10px; background:var(--pine); color:#fff; text-align:center; font-size:1.4rem; font-weight:800; font-variant-numeric:tabular-nums; }
-    .score-total small { display:block; font-size:.62rem; letter-spacing:.1em; text-transform:uppercase; line-height:1.3; }
-    .score-buttons { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.5rem; }
-    .score-buttons button, .score-actions button { min-height:44px; padding:.48rem .3rem; border:1px solid #bbd0bf; border-radius:9px; background:#fff; color:var(--pine-deep); font:700 .86rem/1.25 system-ui,sans-serif; cursor:pointer; transition:transform .16s,background .16s,box-shadow .16s; }
-    .score-buttons button:hover, .score-actions button:hover { transform:translateY(-2px); background:#fff9e8; box-shadow:0 3px 9px #143d3420; }
-    .score-buttons button:active, .score-actions button:active { transform:scale(.96); }
-    .score-buttons button span { display:block; color:var(--muted); font-size:.72rem; font-weight:500; }
-    .score-actions { display:flex; gap:.5rem; margin-top:.65rem; }
-    .score-actions button { padding-inline:.8rem; }
-    .score-actions button:disabled { opacity:.5; cursor:not-allowed; transform:none; box-shadow:none; }
-    .rank { padding:.85rem 1rem; margin:1rem 0; border-radius:10px; background:#edf3ed; font-weight:700; line-height:1.8; }
-    .example { margin-top:1.3rem; padding:1rem 1.15rem; border-radius:12px; background:#f9edf0; border:1px solid #eacfd3; }
-    .example p { margin:.25rem 0 0; }
-    .finish { color:var(--pine-deep); font-size:1.12rem; font-weight:800; }
-    footer { padding:1rem 0 2rem; color:var(--muted); text-align:center; font-size:.84rem; }
-    @keyframes deal-left { from { opacity:0; transform:translateY(30px) rotate(-45deg); } to { opacity:1; transform:rotate(-20deg); } }
-    @keyframes deal-middle { from { opacity:0; transform:translateY(35px) rotate(-15deg); } to { opacity:1; transform:rotate(0); } }
-    @keyframes deal-right { from { opacity:0; transform:translateY(30px) rotate(45deg); } to { opacity:1; transform:rotate(20deg); } }
-    @keyframes float-left { 50% { transform:translateY(-5px) rotate(-18deg); } }
-    @keyframes float-middle { 50% { transform:translateY(-8px) rotate(1deg); } }
-    @keyframes float-right { 50% { transform:translateY(-6px) rotate(18deg); } }
-    @keyframes twinkle { to { opacity:.25; transform:translateY(4px); } }
-    @media (max-width:650px) { .hero-inner { padding:2.7rem 0 8.5rem; } .card-fan { right:calc(50% - 95px); bottom:.4rem; transform:scale(.75); transform-origin:bottom center; } .hero-inner::after { right:-.5rem; } .intro,.feature-grid { grid-template-columns:1fr; gap:.8rem; margin-top:1rem; } .details-grid { grid-template-columns:1fr 1fr; } .panel,.event-card { padding:1.1rem 1.2rem; } .jump { margin-top:2rem; } .rule-section { padding:1.3rem 1.1rem; } .section-head { gap:.65rem; } .number { width:1.8rem; height:1.8rem; } th,td { padding:.55rem .5rem; } .score-buttons { grid-template-columns:repeat(3,minmax(0,1fr)); } }
-    @media (max-width:390px) { .details-grid { grid-template-columns:1fr; } }
-    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; } }
+    :root {
+      color-scheme: light;
+      --forest: #102A23; --forest-2: #173A30; --ivory: #F7F3EA; --paper: #FFFDF8;
+      --gold: #B8903F; --gold-light: #D9B96E; --wine: #6E1E2A; --ink: #1C2420; --muted: #56605A; --line: #DDD5C4;
+      --display: "Cormorant Garamond", "Times New Roman", Georgia, serif;
+      --body: "Jost", "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 76px; }
+    body { margin: 0; color: var(--ink); background: var(--ivory); font: 400 17px/1.7 var(--body); }
+    a { color: var(--wine); }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+    h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.08; letter-spacing: -0.01em; text-wrap: balance; }
+    p { margin: 0; text-wrap: pretty; }
+    ::selection { background: var(--gold-light); color: var(--forest); }
+    .wrap { width: min(100% - 2.5rem, 1080px); margin-inline: auto; }
+    .serif-i { font-family: var(--display); font-style: italic; font-weight: 500; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 26px; border: 1px solid var(--gold-light); font: 500 15px var(--body); letter-spacing: .04em; text-decoration: none; transition: background .2s, color .2s; }
+    .btn-solid { background: var(--gold-light); color: var(--forest); }
+    .btn-solid:hover { background: #E7CB86; }
+    .btn-line { color: var(--ivory); }
+    .btn-line:hover { background: rgba(217,185,110,.12); }
+    .read-progress { position: fixed; z-index: 50; top: 0; left: 0; height: 2px; width: 0; background: var(--gold); pointer-events: none; }
+
+    /* Hero */
+    .hero { position: relative; overflow: hidden; color: var(--ivory); background: var(--forest); background-image: radial-gradient(ellipse at 75% 45%, rgba(217,185,110,.16), transparent 55%), radial-gradient(ellipse at 10% 90%, rgba(110,30,42,.35), transparent 50%); padding: 96px 0 88px; }
+    .bokeh { position: absolute; inset: 0; pointer-events: none; }
+    .bokeh span { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(232,206,140,.55), rgba(232,206,140,0) 70%); animation: drift linear infinite; }
+    .hero-inner { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
+    .hero-copy { flex: 999 1 520px; min-width: 0; }
+    .hero .kicker { display: flex; align-items: center; gap: 14px; font-size: 24px; color: var(--gold-light); }
+    .hero .kicker::before { content: ""; width: 40px; height: 1px; background: var(--gold-light); opacity: .7; }
+    .hero h1 { margin: 10px 0 0; font-size: clamp(52px, 8vw, 104px); }
+    .hero .lede { margin-top: 22px; max-width: 520px; font-size: 18px; color: #C9D3CC; }
+    .countdown { display: flex; gap: 0; margin-top: 36px; border-top: 1px solid rgba(217,185,110,.35); border-bottom: 1px solid rgba(217,185,110,.35); max-width: 460px; }
+    .countdown div { flex: 1; padding: 14px 0 12px; text-align: center; }
+    .countdown div + div { border-left: 1px solid rgba(217,185,110,.2); }
+    .countdown strong { display: block; font: 600 42px/1 var(--display); font-variant-numeric: tabular-nums lining-nums; color: var(--ivory); }
+    .countdown strong.tick { animation: tick .5s ease-out; }
+    .countdown span { font-size: 13px; letter-spacing: .08em; color: #AEB9B1; }
+    .countdown-done { margin-top: 36px; font: italic 500 30px var(--display); color: var(--gold-light); }
+    .must { margin-top: 22px; padding-left: 16px; border-left: 2px solid var(--gold-light); color: var(--ivory); font-size: 16px; font-weight: 500; }
+    .must span { display: block; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-light); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+    .tree { flex: 1 1 290px; max-width: 400px; margin: -40px auto -56px; overflow: visible; }
+    .tree .bulb { animation: twinkle var(--t, 2.4s) ease-in-out var(--d, 0s) infinite alternate; }
+    .tree .star-glow { transform-origin: 200px 50px; animation: starglow 3.2s ease-in-out infinite alternate; }
+
+    .nav { position: sticky; top: 0; z-index: 20; background: rgba(247,243,234,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+    .nav-inner { display: flex; align-items: center; gap: 24px; }
+    .brand { flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 52px; color: var(--forest); font: 600 22px/1 var(--display); text-decoration: none; }
+    .brand .seal-mini { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #A63A4A, #6E1E2A 60%, #4A1019); color: var(--gold-light); font: 600 16px/1 var(--display); box-shadow: inset 0 0 0 2px rgba(217,185,110,.35); }
+    .nav-links { flex: 1; display: flex; justify-content: flex-end; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+    .nav-links a.nav-cta { margin-left: 8px; padding: 0 18px; color: var(--forest); }
+    .nav-links a.nav-cta span { display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border: 1px solid var(--gold); }
+    .nav-links a.nav-cta:hover { border-bottom-color: transparent; }
+    .nav-links a { flex: none; display: inline-flex; align-items: center; min-height: 52px; padding: 0 14px; color: var(--muted); font-size: 15px; font-weight: 500; text-decoration: none; border-bottom: 2px solid transparent; }
+    .nav-links a:hover, .nav-links a.is-active { color: var(--forest); border-bottom-color: var(--gold); }
+
+    main { padding: 72px 0 96px; }
+    section.block { margin-top: 96px; }
+    .label { display: block; font: italic 500 22px var(--display); color: var(--gold); margin-bottom: 6px; }
+    .block h2 { margin: 0; font-size: clamp(38px, 4.6vw, 52px); }
+    .block .sub { margin-top: 12px; max-width: 620px; color: var(--muted); }
+
+    .letter { position: relative; padding: clamp(36px, 6vw, 72px) clamp(24px, 7vw, 88px); background: var(--paper); border: 1px solid var(--line); box-shadow: 0 30px 60px -30px rgba(16,42,35,.25); }
+    .letter::before { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(184,144,63,.35); pointer-events: none; }
+    .letter .seal { position: absolute; top: -26px; right: clamp(24px, 6vw, 72px); width: 64px; height: 64px; }
+    .letter h2 { margin: 0; max-width: 760px; font-size: clamp(36px, 4.6vw, 56px); color: var(--forest); }
+    .letter-body { max-width: 680px; margin-top: 28px; display: flex; flex-direction: column; gap: 20px; font-size: 18px; line-height: 1.8; }
+    .letter blockquote { margin: 10px 0; padding: 4px 0 4px 26px; border-left: 2px solid var(--gold); }
+    .letter blockquote p { font: italic 500 26px/1.45 var(--display); color: var(--forest); }
+    .letter blockquote a { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; font-weight: 500; letter-spacing: .03em; }
+    .signoff-1 { margin-top: 36px; color: var(--muted); }
+    .signoff-2 { margin-top: 2px; font: italic 500 40px/1.1 var(--display); color: var(--wine); }
+
+    .santa { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 0; margin-top: 40px; color: var(--ivory); background: var(--wine); }
+    .santa > div { padding: clamp(28px, 4vw, 48px); }
+    .santa .price { display: flex; flex-direction: column; justify-content: center; border-right: 1px solid rgba(255,255,255,.15); }
+    .santa .price strong { font: 600 clamp(48px, 6vw, 72px)/1 var(--display); color: var(--gold-light); }
+    .santa .price span { margin-top: 8px; color: #E8CFD3; }
+    .santa h2 { margin: 0 0 12px; font-size: 38px; }
+    .santa p { color: #F1E2E4; }
+    .santa a { display: inline-flex; align-items: center; min-height: 44px; margin-top: 14px; color: var(--gold-light); font-weight: 500; }
+
+    .details { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); margin: 32px 0 0; border-top: 1px solid var(--line); }
+    @media (min-width: 820px) { .details { grid-template-columns: repeat(3, 1fr); } }
+    .details div { padding: 22px 24px 22px 0; border-bottom: 1px solid var(--line); }
+    .details dt { font: italic 500 20px var(--display); color: var(--gold); }
+    .details dd { margin: 4px 0 0; font-size: 18px; font-weight: 500; }
+    .details dd a { font-weight: 500; }
+    .details .is-must dt { color: var(--wine); }
+    .details .is-must dd { color: var(--wine); }
+
+    .food { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 32px; }
+    .food > div { padding: 36px; border: 1px solid var(--line); background: var(--paper); }
+    .food .dark { background: var(--forest); color: var(--ivory); border-color: var(--forest); }
+    .food .dark p { color: #C9D3CC; }
+    .food .wine { background: var(--wine); color: var(--ivory); border-color: var(--wine); }
+    .food .wine p { color: #F1E2E4; }
+    .food h3 { margin: 0 0 10px; font-size: 32px; }
+    .food .tag { display: inline-block; margin-bottom: 14px; padding: 3px 10px; border: 1px solid rgba(217,185,110,.6); color: var(--gold-light); font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+    .callout { margin-top: 20px; color: var(--muted); }
+
+    .timeline { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; position: relative; }
+    .timeline li { position: relative; padding-top: 30px; border-top: 1px solid var(--line); }
+    .timeline li::before { content: ""; position: absolute; top: -5px; left: 0; width: 9px; height: 9px; border-radius: 50%; background: var(--gold); }
+    .timeline strong { display: block; font: 600 26px/1.15 var(--display); }
+    .timeline span { display: block; margin-top: 6px; color: var(--muted); }
+    @media (min-width: 1000px) { .timeline { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; } }
+
+    .faq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px; }
+    .faq { border-top: 1px solid var(--line); }
+    .faq-item { border-bottom: 1px solid var(--line); }
+    .faq-q { display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; min-height: 64px; padding: 0; border: 0; background: none; font: 500 18px var(--body); color: var(--ink); text-align: left; cursor: pointer; }
+    .faq-q .sign { flex: none; width: 14px; height: 14px; position: relative; }
+    .faq-q .sign::before, .faq-q .sign::after { content: ""; position: absolute; left: 0; top: 6px; width: 14px; height: 1.5px; background: var(--gold); transition: transform .25s; }
+    .faq-q .sign::after { transform: rotate(90deg); }
+    .faq-q[aria-expanded="true"] .sign::after { transform: rotate(0deg); }
+    .faq-a { padding: 0 0 20px; color: var(--muted); }
+
+    .play-band { margin-top: 96px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding: clamp(32px, 5vw, 56px); color: var(--ivory); background-color: var(--forest-2); background-image: radial-gradient(rgba(0,0,0,.14) 1px, transparent 1.3px), radial-gradient(ellipse at 80% 20%, rgba(217,185,110,.18), transparent 55%); background-size: 4px 4px, 100% 100%; }
+    .play-band h2 { margin: 0; font-size: clamp(32px, 4vw, 46px); max-width: 620px; }
+    .play-band p { margin-top: 10px; color: #C9D3CC; max-width: 560px; }
+
+    footer { padding: 56px 0 40px; color: #AEB9B1; background: var(--forest); }
+    .foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 32px; padding-bottom: 32px; border-bottom: 1px solid rgba(217,185,110,.2); }
+    .foot-brand { display: flex; align-items: center; gap: 16px; }
+    .foot-brand svg { width: 52px; height: 52px; flex: none; }
+    .foot-brand strong { display: block; font: 600 28px/1.1 var(--display); color: var(--ivory); }
+    .foot-brand span { font-size: 15px; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+    .foot-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--gold-light); font-size: 15px; font-weight: 500; text-decoration: none; }
+    .foot-links a:hover { text-decoration: underline; }
+    .foot-note { padding-top: 22px; font: italic 500 20px var(--display); text-align: center; }
+
+    /* First-visit envelope */
+    .intro { display: none; }
+    .show-intro body { overflow: hidden; }
+    .show-intro .intro { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px; background: var(--forest); background-image: radial-gradient(ellipse at 50% 45%, rgba(217,185,110,.18), transparent 60%), radial-gradient(ellipse at 15% 90%, rgba(110,30,42,.35), transparent 55%); transition: opacity .8s ease, visibility 0s .8s; }
+    .intro.is-done { opacity: 0; visibility: hidden; }
+    .intro-stage { position: relative; display: flex; flex-direction: column; align-items: center; gap: 28px; }
+    .envelope { position: relative; width: min(84vw, 520px); aspect-ratio: 1.55 / 1; font-size: calc(min(84vw, 520px) / 26); perspective: 1600px; cursor: pointer; animation: env-in .9s cubic-bezier(.2,.8,.2,1) both; }
+    .env-back, .env-front, .env-flap, .env-card { position: absolute; }
+    .env-back { inset: 0; border-radius: 6px; background: linear-gradient(180deg, #D8CCB4, #E8DECA); box-shadow: 0 40px 80px rgba(0,0,0,.5); }
+    .env-card { left: 5%; right: 5%; top: 6%; bottom: 5%; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .35em; padding: 1em; background: var(--paper); color: var(--ink); text-align: center; box-shadow: 0 6px 20px rgba(0,0,0,.18); transition: transform 1.1s cubic-bezier(.2,.8,.2,1); }
+    .env-card::before { content: ""; position: absolute; inset: .6em; border: 1px solid rgba(184,144,63,.5); pointer-events: none; }
+    .env-card small { font: italic 500 1.15em var(--display); color: var(--gold); }
+    .env-card strong { font: 600 2.15em/1.02 var(--display); color: var(--forest); text-wrap: balance; }
+    .env-card span { font-size: .78em; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+    .env-front { inset: 0; z-index: 3; border-radius: 6px; background: linear-gradient(160deg, #F6EFE2, #E9DFCB); clip-path: polygon(0 0, 50% 54%, 100% 0, 100% 100%, 0 100%); }
+    .env-front::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to top right, transparent calc(50% - 1px), rgba(120,100,70,.25) 50%, transparent calc(50% + 1px)) left bottom / 50% 100% no-repeat, linear-gradient(to top left, transparent calc(50% - 1px), rgba(120,100,70,.25) 50%, transparent calc(50% + 1px)) right bottom / 50% 100% no-repeat; }
+    .env-flap { left: 0; right: 0; top: 0; height: 58%; z-index: 4; transform-origin: 50% 0; background: linear-gradient(180deg, #EFE6D4, #DCCFB6); clip-path: polygon(0 0, 100% 0, 50% 100%); filter: drop-shadow(0 4px 6px rgba(0,0,0,.2)); transition: transform .8s cubic-bezier(.5,0,.3,1), z-index 0s .4s; }
+    .envelope .seal { position: absolute; left: 50%; top: 58%; z-index: 5; width: 4.4em; height: 4.4em; transform: translate(-50%, -50%); transition: transform .45s ease, opacity .45s ease; }
+    .intro.is-open .seal { transform: translate(-50%, -30%) scale(.6) rotate(-20deg); opacity: 0; }
+    .intro.is-open .env-flap { transform: rotateX(180deg); z-index: 1; }
+    .intro.is-card .env-card { transform: translateY(-58%); }
+    .intro.is-done .envelope { transform: translateY(-4%) scale(1.04); transition: transform .8s ease; }
+    .intro-skip { min-height: 44px; padding: 0 18px; border: 1px solid rgba(217,185,110,.45); background: none; color: var(--gold-light); font: 500 14px var(--body); letter-spacing: .08em; cursor: pointer; animation: env-fade 1s .6s both; }
+    .intro-skip:hover { background: rgba(217,185,110,.1); }
+    .intro-hint { font: italic 500 20px var(--display); color: #C9D3CC; animation: env-fade 1s .4s both; }
+    @keyframes env-in { from { opacity: 0; transform: translateY(40px) scale(.94); } }
+    @keyframes env-fade { from { opacity: 0; } }
+
+    @keyframes drift { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(40px, -160px, 0); opacity: 0; } }
+    @keyframes tick { from { opacity: .2; transform: translateY(-6px); } }
+    @keyframes twinkle { from { opacity: 1; } to { opacity: .3; } }
+    @keyframes starglow { from { opacity: .55; transform: scale(.92); } to { opacity: 1; transform: scale(1.08); } }
+
+    @media (max-width: 700px) {
+      .hero { padding: 64px 0 56px; }
+      .countdown strong { font-size: 34px; }
+      .tree { max-width: 260px; margin: 0 auto -24px; }
+      .santa { grid-template-columns: 1fr; }
+      .santa .price { border-right: 0; border-bottom: 1px solid rgba(255,255,255,.15); }
+      .brand { display: none; }
+      .nav-links { justify-content: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .bokeh { display: none; }
+    }
   </style>
 </head>
 <body>
-  <div class="read-progress" aria-hidden="true"></div>
-  <header class="hero">
-    <div class="wrap hero-inner">
-      <p class="eyebrow">Friday 25 December 2026 · Deanside, Melbourne</p>
-      <h1>Christmas with the Chiris</h1>
-      <p class="subtitle">Good food. Great company. Festive vibes.</p>
-      <p class="hero-copy">Join us for a Christmas Braai filled with delicious food, laughter, games, music and a little friendly competition. We can't wait to celebrate with you!</p>
-      <div class="hero-actions"><a href="#event-details">Explore the day ↓</a><a href="#games">See the games ♠</a></div>
-      <div class="gift-range"><strong>AUD $50–$100</strong><span>Secret Santa gift range, per participant</span></div>
-      <p class="countdown-label">Christmas starts in</p>
-      <div class="countdown" id="countdown" aria-label="Countdown to Christmas at 2:30 PM Melbourne time"><div><strong id="days">–</strong><span>Days</span></div><div><strong id="hours">–</strong><span>Hours</span></div><div><strong id="minutes">–</strong><span>Minutes</span></div><div><strong id="seconds">–</strong><span>Seconds</span></div></div>
-      <div class="card-fan" aria-hidden="true">
-        <div class="playing-card"><span>A♠</span><span class="centre">♠</span><span>A♠</span></div>
-        <div class="playing-card"><span>8♥</span><span class="centre">♥</span><span>8♥</span></div>
-        <div class="playing-card joker"><span>J</span><span class="centre">✦</span><span>J</span></div>
+  <div class="intro" id="intro" aria-label="Your invitation">
+    <div class="intro-stage">
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the invitation">
+        <div class="env-back"></div>
+        <div class="env-card"><small>You're invited</small><strong>Christmas with the Chiris</strong><span>Friday 25 December 2026</span></div>
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+        <div class="seal"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="seal-env" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#B8495A"/><stop offset=".55" stop-color="#7A2231"/><stop offset="1" stop-color="#4A1019"/></radialGradient></defs><path d="M32 3c4 0 5 3 8 4s6-1 9 2 1 6 3 9 5 4 5 8-3 5-3 8 3 5 1 9-5 3-8 5-2 6-6 7-5-2-9-2-5 3-9 2-3-5-6-7-6-1-8-5 1-6 1-9-3-4-3-8 3-5 5-8 0-6 3-9 6-1 9-2 4-4 8-4z" fill="url(#seal-env)"/><circle cx="32" cy="32" r="17" fill="none" stroke="#D9B96E" stroke-opacity=".55" stroke-width="1.2"/><text x="32" y="40.5" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="25" font-weight="600" fill="#E6CB86">C</text></svg></div>
       </div>
+      <p class="intro-hint">From Taffie and Tapiwa</p>
+      <button type="button" class="intro-skip" id="intro-skip">Skip</button>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var root = document.documentElement, intro = document.getElementById('intro');
+      if (root.className.indexOf('show-intro') < 0) { intro.parentNode.removeChild(intro); return; }
+      var timers = [], finished = false;
+      function at(ms, fn) { timers.push(setTimeout(fn, ms)); }
+      function finish() {
+        if (finished) return;
+        finished = true;
+        timers.forEach(clearTimeout);
+        try { localStorage.setItem('chiris-envelope-seen', '1'); } catch (e) {}
+        intro.classList.add('is-open', 'is-card', 'is-done');
+        setTimeout(function () {
+          root.className = root.className.replace(/\s*show-intro/, '');
+          if (intro.parentNode) intro.parentNode.removeChild(intro);
+        }, 850);
+      }
+      function open() {
+        if (intro.classList.contains('is-open')) { finish(); return; }
+        timers.forEach(clearTimeout); timers = [];
+        intro.classList.add('is-open');
+        at(700, function () { intro.classList.add('is-card'); });
+        at(2600, finish);
+      }
+      at(1300, open);
+      document.getElementById('envelope').addEventListener('click', open);
+      document.getElementById('envelope').addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+      document.getElementById('intro-skip').addEventListener('click', finish);
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') finish(); });
+    })();
+  </script>
+  <div class="read-progress" aria-hidden="true"></div>
+
+  <header class="hero" id="top">
+    <div class="bokeh" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="serif-i kicker">Christmas Day, 2026</p>
+        <h1>Christmas with the Chiris</h1>
+        <p class="lede">Friday 25 December from 2:30 pm at 20 Shadow Street, Deanside. A long afternoon of good food, music and friendly competition.</p>
+        <p class="must"><span>Please bring</span>Your favourite drink to share. Everyone, no exceptions.</p>
+        <div class="countdown" id="countdown" aria-label="Countdown to 2:30 pm on Christmas Day, Melbourne time">
+          <div><strong data-unit="days">-</strong><span>days</span></div>
+          <div><strong data-unit="hours">-</strong><span>hours</span></div>
+          <div><strong data-unit="minutes">-</strong><span>minutes</span></div>
+          <div><strong data-unit="seconds">-</strong><span>seconds</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#details">View the details</a>
+          <a class="btn btn-line" href="how-to-play.html">How the gift game works</a>
+        </div>
+      </div>
+      <svg class="tree" role="img" aria-label="A Christmas tree with twinkling lights and presents underneath" viewBox="0 0 400 500">
+        <defs>
+          <radialGradient id="tree-halo" cx="50%" cy="45%" r="50%"><stop offset="0" stop-color="#E8CE8C" stop-opacity=".28"/><stop offset="1" stop-color="#E8CE8C" stop-opacity="0"/></radialGradient>
+          <linearGradient id="tier-fill" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#0B3020"/><stop offset=".45" stop-color="#1A5434"/><stop offset=".8" stop-color="#256B42"/><stop offset="1" stop-color="#174A2E"/></linearGradient>
+          <linearGradient id="tier-shade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#03130C" stop-opacity=".6"/><stop offset=".5" stop-color="#03130C" stop-opacity="0"/><stop offset="1" stop-color="#7FBF8A" stop-opacity=".12"/></linearGradient>
+          <linearGradient id="trunk" x1="0" x2="1"><stop offset="0" stop-color="#2F1E10"/><stop offset=".5" stop-color="#6A4426"/><stop offset="1" stop-color="#2F1E10"/></linearGradient>
+          <linearGradient id="star-fill" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#FFF1C4"/><stop offset=".5" stop-color="#E2BE6A"/><stop offset="1" stop-color="#A9802F"/></linearGradient>
+          <radialGradient id="bauble-wine" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#E0717E"/><stop offset=".45" stop-color="#8E2A38"/><stop offset="1" stop-color="#3E0D16"/></radialGradient>
+          <radialGradient id="bauble-gold" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#FFF0C2"/><stop offset=".45" stop-color="#C9A04D"/><stop offset="1" stop-color="#6B4E17"/></radialGradient>
+          <radialGradient id="bauble-ivory" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#E6DFCF"/><stop offset="1" stop-color="#8C8576"/></radialGradient>
+          <filter id="bulb-glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3.2"/></filter>
+          <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+        </defs>
+        <ellipse cx="200" cy="250" rx="190" ry="230" fill="url(#tree-halo)"/>
+        <ellipse cx="200" cy="482" rx="150" ry="12" fill="#000" opacity=".35" filter="url(#soft)"/>
+        <rect x="186" y="418" width="28" height="40" rx="2" fill="url(#trunk)"/>
+        <g id="tree-tiers"></g>
+        <g id="tree-baubles"></g>
+        <g id="tree-lights"></g>
+        <g id="tree-presents">
+          <g><rect x="104" y="436" width="62" height="46" rx="2" fill="#6E1E2A"/><rect x="104" y="436" width="62" height="46" rx="2" fill="url(#tier-shade)" opacity=".5"/><rect x="131" y="436" width="8" height="46" fill="#D9B96E"/><rect x="104" y="454" width="62" height="8" fill="#D9B96E"/><path d="M135 436 c-14 -14 -24 -2 -12 2 z M135 436 c14 -14 24 -2 12 2 z" fill="#D9B96E"/></g>
+          <g><rect x="232" y="446" width="70" height="36" rx="2" fill="#2E4A6B"/><rect x="262" y="446" width="8" height="36" fill="#F4EFE4"/><rect x="232" y="460" width="70" height="7" fill="#F4EFE4"/><path d="M266 446 c-12 -12 -22 -1 -10 2 z M266 446 c12 -12 22 -1 10 2 z" fill="#F4EFE4"/></g>
+          <g><rect x="168" y="456" width="52" height="26" rx="2" fill="#F4EFE4"/><rect x="190" y="456" width="7" height="26" fill="#8E2A38"/><rect x="168" y="466" width="52" height="6" fill="#8E2A38"/></g>
+        </g>
+        <circle class="star-glow" cx="200" cy="50" r="30" fill="#FFE7A6" opacity=".7" filter="url(#soft)"/>
+        <path d="M200 26 L207.1 41.2 L223.8 43.3 L211.5 54.8 L214.6 71.3 L200 63.2 L185.4 71.3 L188.5 54.8 L176.2 43.3 L192.9 41.2 Z" fill="url(#star-fill)" stroke="#FFF3D1" stroke-width=".8" stroke-linejoin="round"/>
+      </svg>
     </div>
   </header>
 
+  <nav class="nav" aria-label="Sections">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><span class="seal-mini" aria-hidden="true">C</span>The Chiris</a>
+      <div class="nav-links">
+      <a href="#welcome">Welcome</a>
+      <a href="#details">Details</a>
+      <a href="#secret-santa">Secret Santa</a>
+      <a href="#food">Food and drinks</a>
+      <a href="#schedule">The day</a>
+      <a href="#faqs">FAQs</a>
+      <a class="nav-cta" href="how-to-play.html"><span>How to play</span></a>
+      </div>
+    </div>
+  </nav>
+
   <main class="wrap">
-    <nav class="jump" aria-label="Explore the website"><p class="jump-label">Find your way</p><div class="jump-links"><a href="#event-details">Details</a><a href="#food">Food &amp; drinks</a><a href="#secret-santa">Secret Santa</a><a href="#schedule">The day</a><a href="#music-photos">Music &amp; photos</a><a href="#faqs">FAQs</a><a href="#games">Games &amp; rules</a></div></nav>
-    <div class="intro">
-      <div class="panel">
-        <h2>You're invited</h2>
-        <p>Come dressed comfortably. Bring your favourite drink, some meat or a dessert, and a wrapped gift if you're joining Secret Santa. Get ready to eat, play, pick, steal and make memories together.</p>
+    <section class="letter" id="welcome" aria-labelledby="welcome-title">
+      <div class="seal"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="seal-letter" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#B8495A"/><stop offset=".55" stop-color="#7A2231"/><stop offset="1" stop-color="#4A1019"/></radialGradient></defs><path d="M32 3c4 0 5 3 8 4s6-1 9 2 1 6 3 9 5 4 5 8-3 5-3 8 3 5 1 9-5 3-8 5-2 6-6 7-5-2-9-2-5 3-9 2-3-5-6-7-6-1-8-5 1-6 1-9-3-4-3-8 3-5 5-8 0-6 3-9 6-1 9-2 4-4 8-4z" fill="url(#seal-letter)"/><circle cx="32" cy="32" r="17" fill="none" stroke="#D9B96E" stroke-opacity=".55" stroke-width="1.2"/><text x="32" y="40.5" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="25" font-weight="600" fill="#E6CB86">C</text></svg></div>
+      <h2 id="welcome-title">Merry Christmas from the Chiris 🎄🎁❤️</h2>
+      <div class="letter-body">
+        <p>Our first Christmas as the Chiris feels a little extra special. 🎄🥹 But what we’re most grateful for this year is the people who made it feel so full of love. If you’re reading this, you’re one of them. ❤️✨</p>
+        <p>May your home be full of peace, your table full of good food, and may nobody say “just a small piece” and then take half the dessert. 🍰😂</p>
+        <blockquote>
+          <p>✨ “For today in the city of David a savior has been born for you who is Messiah and Lord.”</p>
+          <a href="https://bible.usccb.org/bible/luke/2" target="_blank" rel="noopener">Luke 2:11</a>
+        </blockquote>
+        <p>Here’s to a wonderful 2027 filled with God’s blessings, good health and more chances to laugh around the same table. 🥂🙏🏾✨</p>
       </div>
-      <div class="panel">
-        <h2>A note from us</h2>
-        <p>Good food is even better when we share it. Let us know what you plan to bring so we can enjoy a bit of everything.</p>
-        <p>With love,<br><strong>Taffie &amp; Tapiwa</strong></p>
+      <p class="signoff-1">Lots of love,</p>
+      <p class="signoff-2">Taffie and Tapiwa Chiri ❤️</p>
+    </section>
+
+    <section class="block" id="details" aria-labelledby="details-title">
+      <span class="label">The essentials</span>
+      <h2 id="details-title">The details</h2>
+      <dl class="details">
+        <div><dt>When</dt><dd>Friday 25 December 2026<br>2:30 pm AEDT</dd></div>
+        <div><dt>Where</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=20+Shadow+Street+Deanside+VIC+3336" target="_blank" rel="noopener">20 Shadow Street<br>Deanside VIC 3336</a></dd></div>
+        <div><dt>Theme</dt><dd>Christmas braai</dd></div>
+        <div><dt>Dress</dt><dd>Comfortable and relaxed</dd></div>
+        <div><dt>Bring</dt><dd>Meat or a dessert</dd></div>
+        <div class="is-must"><dt>Drinks, a must</dt><dd>Everyone brings their favourite drink to share</dd></div>
+      </dl>
+    </section>
+
+    <section class="santa" id="secret-santa" aria-labelledby="santa-title">
+      <div class="price"><strong>$50 to $100</strong><span>Gift value per person, in AUD</span></div>
+      <div>
+        <h2 id="santa-title">Secret Santa</h2>
+        <p>Bring one wrapped, unlabelled gift. All gifts go in one pile, and a round of cards decides who picks, steals or defends. Nobody buys for a named person.</p>
+        <a href="how-to-play.html">See how the gift game works</a>
       </div>
-    </div>
+    </section>
 
-    <section class="event-card" id="event-details" aria-labelledby="event-details-title">
-      <p class="eyebrow-dark">The essentials</p><h2 id="event-details-title">The details</h2>
-      <div class="details-grid">
-        <div class="detail"><small>When</small><strong>Friday, 25 December 2026<br>2:30 PM AEDT</strong></div>
-        <div class="detail"><small>Where</small><strong>Chiri Residence<br>Deanside, Melbourne</strong></div>
-        <div class="detail"><small>Theme</small><strong>Christmas Braai</strong></div>
-        <div class="detail"><small>Dress</small><strong>Comfortable &amp; relaxed</strong></div>
-        <div class="detail"><small>Food</small><strong>Bring meat or a dessert</strong></div>
-        <div class="detail"><small>Drinks</small><strong>Bring your favourite drink</strong></div>
+    <section class="block" id="food" aria-labelledby="food-title">
+      <span class="label">Around the table</span>
+      <h2 id="food-title">Food and drinks</h2>
+      <div class="food">
+        <div class="dark"><h3>For the braai</h3><p>Beef, chicken, pork, sausages or another favourite for the grill.</p></div>
+        <div><h3>Or something sweet</h3><p>A cake, pudding or another dessert is just as welcome.</p></div>
+        <div class="wine"><span class="tag">Everyone</span><h3>And your favourite drink</h3><p>Everyone brings one to share, whatever else you bring. Beer, wine, bubbles, soft drink or something special: if it's your favourite, bring it.</p></div>
       </div>
-      <p class="muted">The exact address will be shared privately by the hosts.</p>
+      <p class="callout">Meat or dessert is your call, and the drink is a given. Let us know what you're bringing so we get a bit of everything.</p>
     </section>
 
-    <section class="event-card" id="food" aria-labelledby="food-title">
-      <p class="eyebrow-dark">Around the table</p><h2 id="food-title">Food &amp; drinks</h2>
-      <div class="feature-grid">
-        <div class="feature"><span class="icon" aria-hidden="true">♨</span><h3>Something for the braai</h3><p>Bring meat to share. Beef, chicken, pork, sausages or another favourite are all welcome.</p></div>
-        <div class="feature"><span class="icon" aria-hidden="true">✦</span><h3>Or something sweet</h3><p>A cake, pudding or other dessert is just as welcome. Bring your favourite drink too.</p></div>
-      </div>
-      <p class="note">Please tell the hosts what you're bringing so we can avoid too much of the same thing.</p>
-    </section>
-
-    <section class="event-card" id="secret-santa" aria-labelledby="secret-santa-title">
-      <p class="eyebrow-dark">Pick, steal, smile</p><h2 id="secret-santa-title">Secret Santa</h2>
-      <p>If you're participating, bring <strong>one wrapped, unlabelled gift worth AUD $50–$100</strong>. Gifts go in one pile, then the games decide the order. You'll pick or steal an opened gift instead of buying for a named person.</p>
-      <p><a href="#games">Read the full game rules ↓</a></p>
-    </section>
-
-    <section class="event-card" id="schedule" aria-labelledby="schedule-title">
-      <p class="eyebrow-dark">A relaxed day</p><h2 id="schedule-title">The day at a glance</h2>
-      <p>Only the start time is set. We'll let the rest of the day unfold together.</p>
-      <ul class="timeline">
-        <li><strong>2:30 PM · Come on in</strong><br>Arrivals, welcome drinks and gift drop-off.</li>
-        <li><strong>Later · Braai &amp; catch-ups</strong><br>Food, music and time together.</li>
-        <li><strong>When we're ready · Games</strong><br>Crazy Eights, Bad Santa and friendly competition.</li>
-        <li><strong>As the day goes on · Dessert &amp; photos</strong><br>A little more of everything we came for.</li>
-      </ul>
-      <p class="muted">This is a flexible sequence, not a fixed timetable.</p>
-    </section>
-
-    <section class="event-card" id="music-photos" aria-labelledby="music-photos-title">
-      <p class="eyebrow-dark">The atmosphere</p><h2 id="music-photos-title">Music &amp; memories</h2>
-      <p>Expect music, laughter and plenty of photo moments. Playlist and photo-sharing details will come from the hosts privately.</p>
-    </section>
-
-    <section class="event-card faq" id="faqs" aria-labelledby="faqs-title">
-      <p class="eyebrow-dark">Good to know</p><h2 id="faqs-title">FAQs</h2>
-      <details><summary>What should I wear?</summary><p>Comfortable, relaxed clothes so you can enjoy the day.</p></details>
-      <details><summary>What should I bring?</summary><p>Meat or a dessert, your favourite drink, and a wrapped gift if you're participating in Secret Santa.</p></details>
-      <details><summary>How much should the gift cost?</summary><p>Between AUD $50 and $100 per participating person.</p></details>
-      <details><summary>When does Christmas start?</summary><p>2:30 PM on Friday, 25 December 2026 (Melbourne time, AEDT).</p></details>
-      <details><summary>Where is it?</summary><p>The Chiri Residence in Deanside. The exact address will be shared privately by the hosts.</p></details>
-    </section>
-
-    <div class="game-title" id="games"><p class="eyebrow-dark">A little friendly competition</p><h2>Crazy Eights × Bad Santa</h2><p>One round of Crazy Eights sets the gift order. Then open, steal or defend a gift. Keep these rules handy at the table.</p></div>
-    <div class="intro">
-      <div class="panel"><h2>Gift game setup</h2><p>Put all wrapped gifts in one pile. Set aside one bonus Joker and something to mark a locked gift.</p></div>
-      <div class="panel"><h2>Two decks</h2><p>Use one deck <strong>with Jokers</strong> for Crazy Eights and a separate deck <strong>without Jokers</strong> for negotiation and tiebreakers.</p></div>
-    </div>
-
-    <nav class="jump" aria-label="Jump to rules">
-      <p class="jump-label">Jump to a rule</p>
-      <div class="jump-links">
-        <a href="#turn-order">Turn order</a>
-        <a href="#house-scoring">House scoring</a>
-        <a href="#negotiation-cards">Negotiation cards</a>
-        <a href="#stealing-defending">Stealing &amp; defending</a>
-        <a href="#game-end">How it ends</a>
-      </div>
-    </nav>
-
-    <section class="rule-section" id="turn-order" aria-labelledby="turn-order-title">
-      <div class="section-head"><span class="number" aria-hidden="true">1</span><h2 id="turn-order-title">Turn order</h2></div>
-      <ol>
-        <li>Play one round of Crazy Eights using the house rules. The first player to empty their hand wins, <strong>goes first in Bad Santa</strong>, and receives the <strong>bonus Joker</strong>.</li>
-        <li>Everyone else totals the cards left in their hand using the house scores below. Order these players from <strong>lowest total to highest</strong>. The highest total goes last.</li>
-        <li>If totals tie, each tied player draws a tiebreaker from the separate deck. Compare <strong>ranks, not points</strong>: higher rank goes later. Redraw among anyone still tied. Ace is high, 2 is low, and there are no Jokers.</li>
+    <section class="block" id="schedule" aria-labelledby="schedule-title">
+      <span class="label">A relaxed day</span>
+      <h2 id="schedule-title">The day at a glance</h2>
+      <p class="sub">Only the start time is fixed. The rest unfolds as we go.</p>
+      <ol class="timeline">
+        <li><strong>2:30 pm</strong><span>Arrivals, welcome drinks and gift drop-off. Bring your favourite drink to share.</span></li>
+        <li><strong>Braai and catch-ups</strong><span>Food, music and time together.</span></li>
+        <li><strong>Games</strong><span>Crazy Eights, then the Bad Santa gift game.</span></li>
+        <li><strong>Dessert and photos</strong><span>A little more of everything we came for.</span></li>
+        <li><strong>Late, very late</strong><span>It ends when we run out of food and alcohol. Need somewhere to crash? Let us know in advance.</span></li>
       </ol>
     </section>
 
-    <section class="rule-section" id="house-scoring" aria-labelledby="house-scoring-title">
-      <div class="section-head"><span class="number" aria-hidden="true">2</span><h2 id="house-scoring-title">House scoring</h2></div>
-      <p>Count only the cards left in your Crazy Eights hand.</p>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th scope="col">Card</th><th scope="col">Points</th></tr></thead>
-          <tbody>
-            <tr><td>Ace of spades (A♠)</td><td>100</td></tr>
-            <tr><td>Joker</td><td>50</td></tr>
-            <tr><td>8</td><td>40</td></tr>
-            <tr><td>2</td><td>25</td></tr>
-            <tr><td>7</td><td>14</td></tr>
-            <tr><td>All other Aces</td><td>11 each</td></tr>
-            <tr><td>J, Q and K</td><td>10 each</td></tr>
-            <tr><td>3, 4, 5, 6, 9 and 10</td><td>Face value</td></tr>
-          </tbody>
-        </table>
+    <section class="block faq-grid" id="faqs" aria-labelledby="faqs-title">
+      <div>
+        <span class="label">Good to know</span>
+        <h2 id="faqs-title">Questions</h2>
+        <p class="sub">Expect music, laughter and plenty of photos. Playlist and photo-sharing details will come from the hosts.</p>
       </div>
-      <div class="score-helper" aria-label="Crazy Eights hand total helper">
-        <div class="score-helper-head">
-          <div><h3>Count your hand</h3><p>Tap each card left in your hand to add its points.</p></div>
-          <output class="score-total" id="score-total" aria-live="polite"><small>Total</small>0</output>
-        </div>
-        <div class="score-buttons" id="score-buttons">
-          <button type="button" data-points="100">A♠<span>100</span></button>
-          <button type="button" data-points="50">Joker<span>50</span></button>
-          <button type="button" data-points="40">8<span>40</span></button>
-          <button type="button" data-points="25">2<span>25</span></button>
-          <button type="button" data-points="14">7<span>14</span></button>
-          <button type="button" data-points="11">Other Ace<span>11</span></button>
-          <button type="button" data-points="10">J / Q / K<span>10</span></button>
-          <button type="button" data-points="3">3<span>3</span></button>
-          <button type="button" data-points="4">4<span>4</span></button>
-          <button type="button" data-points="5">5<span>5</span></button>
-          <button type="button" data-points="6">6<span>6</span></button>
-          <button type="button" data-points="9">9<span>9</span></button>
-          <button type="button" data-points="10">10<span>10</span></button>
-        </div>
-        <div class="score-actions"><button type="button" id="score-undo" disabled>Undo last</button><button type="button" id="score-reset" disabled>Reset</button></div>
+      <div class="faq">
+        <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">What should I wear?<span class="sign" aria-hidden="true"></span></button><div class="faq-a" hidden><p>Comfortable, relaxed clothes so you can enjoy the day.</p></div></div>
+        <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">What should I bring?<span class="sign" aria-hidden="true"></span></button><div class="faq-a" hidden><p>Your favourite drink to share (everyone, no exceptions), plus meat or a dessert, and a wrapped gift if you're joining Secret Santa.</p></div></div>
+        <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">How much should the gift cost?<span class="sign" aria-hidden="true"></span></button><div class="faq-a" hidden><p>Between AUD $50 and $100 per participating person.</p></div></div>
+        <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">When does it start?<span class="sign" aria-hidden="true"></span></button><div class="faq-a" hidden><p>2:30 pm on Friday 25 December 2026, Melbourne time (AEDT).</p></div></div>
+        <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">When does it end?<span class="sign" aria-hidden="true"></span></button><div class="faq-a" hidden><p>When we run out of food and alcohol. If you'd like somewhere to crash for the night, please let us know in advance.</p></div></div>
+        <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Where is it?<span class="sign" aria-hidden="true"></span></button><div class="faq-a" hidden><p>20 Shadow Street, Deanside VIC 3336.</p></div></div>
       </div>
     </section>
 
-    <section class="rule-section" id="negotiation-cards" aria-labelledby="negotiation-cards-title">
-      <div class="section-head"><span class="number" aria-hidden="true">3</span><h2 id="negotiation-cards-title">Negotiation cards</h2></div>
-      <ul>
-        <li>Everyone, including the Crazy Eights winner, draws <strong>one regular negotiation card</strong> from the separate deck and keeps it secret.</li>
-        <li>Negotiation uses rank only. Suits and Crazy Eights point values do not matter.</li>
-      </ul>
-      <div class="rank" aria-label="Negotiation ranks from highest to lowest">A &gt; K &gt; Q &gt; J &gt; 10 &gt; 9 &gt; 8 &gt; 7 &gt; 6 &gt; 5 &gt; 4 &gt; 3 &gt; 2</div>
-      <ul>
-        <li>Each card can be used <strong>once</strong>, to steal <strong>or</strong> to defend. A played card is spent even if its player loses.</li>
-        <li>Without an unused card, you can still open a gift, but you cannot steal or defend.</li>
-        <li>The Crazy Eights winner may use both their regular card and the bonus Joker, <strong>in separate contests</strong>.</li>
-      </ul>
-    </section>
-
-    <section class="rule-section" id="stealing-defending" aria-labelledby="stealing-defending-title">
-      <div class="section-head"><span class="number" aria-hidden="true">4</span><h2 id="stealing-defending-title">Stealing &amp; defending</h2></div>
-      <ol>
-        <li><strong>Player 1 opens a wrapped gift.</strong> On later turns, the active player opens a wrapped gift or commits an unused card to challenge for an <strong>opened, unlocked</strong> gift.</li>
-        <li>If the holder defends with a regular card, reveal both regular cards together. Higher rank wins. If ranks tie, both players draw fresh tiebreaker cards and redraw if still tied. Both original cards are spent; tiebreakers do not become replacement negotiation cards.</li>
-        <li>If the holder cannot or chooses not to defend, the steal succeeds. The stealer still spends the card they committed.</li>
-        <li><strong>The bonus Joker is no contest.</strong> It can steal or defend. Whoever plays it gets or keeps the gift and <strong>locks it for the rest of the game</strong>. Mark that gift. If the stealer plays the Joker, the holder does not reveal or spend a card. If the holder defends with the Joker, the stealer’s committed card is still spent.</li>
-      </ol>
-      <div class="example"><strong>Example</strong><p>You challenge with a Queen and the holder defends with a 9. You win the gift, both regular cards are spent, and the former holder gets the next move. The Queen’s Crazy Eights score does not matter here.</p></div>
-    </section>
-
-    <section class="rule-section" id="game-end" aria-labelledby="game-end-title">
-      <div class="section-head"><span class="number" aria-hidden="true">5</span><h2 id="game-end-title">How the game ends</h2></div>
-      <ul>
-        <li>If your steal fails, open a wrapped gift.</li>
-        <li>If your gift is stolen, immediately open a wrapped gift or spend an unused card to challenge for a <strong>different</strong> unlocked gift. No immediate steal-backs.</li>
-        <li>Once someone opens a wrapped gift, advance to the next player in the original order.</li>
-      </ul>
-      <p class="note finish">The game ends when everyone has one gift. No final swap.</p>
+    <section class="play-band" aria-labelledby="play-title">
+      <div>
+        <span class="label" style="color: var(--gold-light)">After lunch</span>
+        <h2 id="play-title">Crazy Eights, then Bad Santa</h2>
+        <p>Watch a full 8-player round step by step, and use the hand calculator at the table.</p>
+      </div>
+      <a class="btn btn-solid" href="how-to-play.html">How to play</a>
     </section>
   </main>
-  <footer>Christmas at the Chiri Residence · With love, Taffie &amp; Tapiwa</footer>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div class="foot-brand"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="seal-foot" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#B8495A"/><stop offset=".55" stop-color="#7A2231"/><stop offset="1" stop-color="#4A1019"/></radialGradient></defs><path d="M32 3c4 0 5 3 8 4s6-1 9 2 1 6 3 9 5 4 5 8-3 5-3 8 3 5 1 9-5 3-8 5-2 6-6 7-5-2-9-2-5 3-9 2-3-5-6-7-6-1-8-5 1-6 1-9-3-4-3-8 3-5 5-8 0-6 3-9 6-1 9-2 4-4 8-4z" fill="url(#seal-foot)"/><circle cx="32" cy="32" r="17" fill="none" stroke="#D9B96E" stroke-opacity=".55" stroke-width="1.2"/><text x="32" y="40.5" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="25" font-weight="600" fill="#E6CB86">C</text></svg><div><strong>Christmas with the Chiris</strong><span>Friday 25 December 2026, 2:30 pm. 20 Shadow Street, Deanside VIC 3336</span></div></div>
+        <nav class="foot-links" aria-label="Footer">
+          <a href="#details">Details</a>
+          <a href="#faqs">FAQs</a>
+          <a href="how-to-play.html">How to play</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=20+Shadow+Street+Deanside+VIC+3336" target="_blank" rel="noopener">Directions</a>
+        </nav>
+      </div>
+      <p class="foot-note">With love from Taffie and Tapiwa</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
   <script>
-    const eventTime = new Date('2026-12-25T14:30:00+11:00').getTime();
-    const countdown = document.getElementById('countdown');
-    function updateCountdown() {
-      const remaining = Math.max(0, eventTime - Date.now());
+  $(function () {
+    'use strict';
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Soft gold bokeh drifting up through the hero
+    if (!reduceMotion) {
+      var $bokeh = $('.bokeh');
+      for (var b = 0; b < 22; b++) {
+        var size = 10 + (b * 7) % 46;
+        $('<span></span>').css({
+          left: ((b * 37) % 100) + '%', top: (30 + (b * 23) % 70) + '%', width: size, height: size,
+          opacity: 0.25 + (b % 4) * 0.12, animationDuration: (14 + (b % 6) * 3) + 's', animationDelay: (-(b * 1.9) % 18).toFixed(1) + 's'
+        }).appendTo($bokeh);
+      }
+    }
+
+    // Build the Christmas tree: layered branch tiers, needle texture, baubles and twinkling lights
+    var svgNS = 'http://www.w3.org/2000/svg';
+    var seed = 11;
+    function rnd() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+    function el(name, attrs, parent) {
+      var n = document.createElementNS(svgNS, name);
+      $.each(attrs, function (k, v) { n.setAttribute(k, v); });
+      if (parent) parent.appendChild(n);
+      return n;
+    }
+    var APEX = 64, BASE = 428, CX = 200, TIERS = 7;
+    function halfWidth(y) { return 10 + (y - APEX) / (BASE - APEX) * 158; }
+    var tiers = [];
+    for (var t = 0; t < TIERS; t++) {
+      var yb = APEX + (t + 1) * (BASE - APEX) / TIERS;
+      var yt = t === 0 ? APEX - 6 : yb - (BASE - APEX) / TIERS * 2.1;
+      tiers.push({ yt: yt, yb: yb, hw: halfWidth(yb) });
+    }
+    var tierGroup = document.getElementById('tree-tiers');
+    for (var ti = TIERS - 1; ti >= 0; ti--) {
+      var tr = tiers[ti], h = tr.yb - tr.yt, tips = 3 + ti;
+      var d = 'M' + CX + ' ' + tr.yt.toFixed(1) +
+        ' Q' + (CX + tr.hw * 0.42).toFixed(1) + ' ' + (tr.yb - h * 0.38).toFixed(1) + ' ' + (CX + tr.hw).toFixed(1) + ' ' + (tr.yb + 4).toFixed(1);
+      for (var k = 1; k <= tips; k++) {
+        var x0 = CX + tr.hw - (k - 1) * (2 * tr.hw / tips), x1 = CX + tr.hw - k * (2 * tr.hw / tips);
+        var tipY = tr.yb + 2 + rnd() * 7;
+        d += ' Q' + ((x0 + x1) / 2).toFixed(1) + ' ' + (tr.yb - 9 - rnd() * 5).toFixed(1) + ' ' + x1.toFixed(1) + ' ' + tipY.toFixed(1);
+      }
+      d += ' Q' + (CX - tr.hw * 0.42).toFixed(1) + ' ' + (tr.yb - h * 0.38).toFixed(1) + ' ' + CX + ' ' + tr.yt.toFixed(1) + ' Z';
+      var g = el('g', {}, tierGroup);
+      el('path', { d: d, fill: 'url(#tier-fill)' }, g);
+      el('path', { d: d, fill: 'url(#tier-shade)' }, g);
+      // Needle clusters, lighter toward the right where the light falls
+      var count = 130 + ti * 44;
+      for (var n = 0; n < count; n++) {
+        var y = tr.yt + h * (0.3 + rnd() * 0.72);
+        var span = tr.hw * Math.min(1, (y - tr.yt) / h) * 1.04;
+        var x = CX + (rnd() * 2 - 1) * span;
+        var side = x >= CX ? 1 : -1;
+        var ang = (side > 0 ? 0 : Math.PI) + side * (0.35 + rnd() * 0.6);
+        var len = 5 + rnd() * 7;
+        var lit = (x - CX) / (tr.hw || 1);
+        var shades = lit > 0.25 ? ['#3E8F5A', '#4FA066', '#2F7A4C', '#62AD72'] : (lit < -0.35 ? ['#164A2E', '#1C5636', '#0F3A24'] : ['#2A6E45', '#347D50', '#1E5C3A']);
+        el('line', {
+          x1: x.toFixed(1), y1: y.toFixed(1), x2: (x + Math.cos(ang) * len).toFixed(1), y2: (y + Math.sin(ang) * len).toFixed(1),
+          stroke: shades[Math.floor(rnd() * shades.length)], 'stroke-width': (0.9 + rnd() * 0.8).toFixed(2), 'stroke-linecap': 'round', opacity: (0.55 + rnd() * 0.4).toFixed(2)
+        }, g);
+      }
+      // Sprigs along the lower edge break up the outline so it reads as branches, not a cut-out
+      var sprigs = 18 + ti * 8;
+      for (var q = 0; q < sprigs; q++) {
+        var sx = CX + (rnd() * 2 - 1) * tr.hw * 0.98, sy = tr.yb - 4 + rnd() * 8;
+        var sa = Math.PI / 2 + (sx - CX) / tr.hw * 0.9 + (rnd() - 0.5) * 0.6, sl = 6 + rnd() * 8;
+        el('line', {
+          x1: sx.toFixed(1), y1: (sy - 3).toFixed(1), x2: (sx + Math.cos(sa) * sl).toFixed(1), y2: (sy + Math.sin(sa) * sl).toFixed(1),
+          stroke: rnd() > 0.5 ? '#2A6E45' : '#1C5636', 'stroke-width': 1.3, 'stroke-linecap': 'round', opacity: 0.85
+        }, g);
+      }
+    }
+    // Baubles
+    var baubleGroup = document.getElementById('tree-baubles');
+    var fills = ['url(#bauble-wine)', 'url(#bauble-gold)', 'url(#bauble-ivory)', 'url(#bauble-wine)', 'url(#bauble-gold)'];
+    var spots = [[0.38, -0.45], [0.47, 0.5], [0.58, -0.1], [0.66, 0.62], [0.7, -0.68], [0.8, 0.2], [0.86, -0.38], [0.93, 0.74], [0.95, -0.8], [0.97, 0.05], [0.52, 0.12], [0.76, -0.05]];
+    spots.forEach(function (sp, k) {
+      var y = APEX + sp[0] * (BASE - APEX), x = CX + sp[1] * halfWidth(y) * 0.85, r = 5 + (k % 3);
+      el('line', { x1: x, y1: y - r - 4, x2: x, y2: y - r, stroke: '#D9B96E', 'stroke-width': 0.8 }, baubleGroup);
+      el('circle', { cx: x.toFixed(1), cy: y.toFixed(1), r: r, fill: fills[k % fills.length] }, baubleGroup);
+    });
+    // String lights draped in swags around the tree
+    var lightGroup = document.getElementById('tree-lights');
+    var colours = ['#FFE9B0', '#FFE9B0', '#FFD27A', '#FFE9B0', '#FF8A7A', '#FFE9B0', '#9FD0FF'];
+    for (var sw = 0; sw < 6; sw++) {
+      var y0 = 112 + sw * 52, y1 = y0 + 24;
+      var p0 = [CX - halfWidth(y0) * 0.86, y0], p2 = [CX + halfWidth(y1) * 0.86, y1], p1 = [CX, y0 + 30 + sw * 2];
+      el('path', { d: 'M' + p0.join(' ') + ' Q' + p1.join(' ') + ' ' + p2.join(' '), fill: 'none', stroke: '#0A1F14', 'stroke-width': 0.9, opacity: 0.8 }, lightGroup);
+      var bulbs = 7 + sw * 2;
+      for (var b = 0; b <= bulbs; b++) {
+        var u = b / bulbs, iu = 1 - u;
+        var bx = iu * iu * p0[0] + 2 * iu * u * p1[0] + u * u * p2[0];
+        var by = iu * iu * p0[1] + 2 * iu * u * p1[1] + u * u * p2[1];
+        var c = colours[Math.floor(rnd() * colours.length)];
+        var bg = el('g', { 'class': 'bulb' }, lightGroup);
+        bg.style.setProperty('--t', (1.6 + rnd() * 2.2).toFixed(2) + 's');
+        bg.style.setProperty('--d', (-rnd() * 3).toFixed(2) + 's');
+        el('circle', { cx: bx.toFixed(1), cy: by.toFixed(1), r: 6.5, fill: c, opacity: 0.55, filter: 'url(#bulb-glow)' }, bg);
+        el('circle', { cx: bx.toFixed(1), cy: (by + 1).toFixed(1), r: 2.4, fill: c }, bg);
+        el('circle', { cx: (bx - 0.7).toFixed(1), cy: (by + 0.3).toFixed(1), r: 0.8, fill: '#FFFFFF', opacity: 0.9 }, bg);
+      }
+    }
+
+    // Countdown
+    var eventTime = new Date('2026-12-25T14:30:00+11:00').getTime();
+    var $cd = $('#countdown');
+    var last = {};
+    function pad(v) { return String(v).padStart(2, '0'); }
+    function tick() {
+      var remaining = Math.max(0, eventTime - Date.now());
       if (remaining === 0) {
-        countdown.textContent = 'Merry Christmas! The celebration has begun.';
+        $cd.replaceWith('<p class="countdown-done">Merry Christmas. The celebration has begun.</p>');
+        clearInterval(timer);
         return;
       }
-      const seconds = Math.floor(remaining / 1000);
-      document.getElementById('days').textContent = Math.floor(seconds / 86400);
-      document.getElementById('hours').textContent = String(Math.floor(seconds / 3600) % 24).padStart(2, '0');
-      document.getElementById('minutes').textContent = String(Math.floor(seconds / 60) % 60).padStart(2, '0');
-      document.getElementById('seconds').textContent = String(seconds % 60).padStart(2, '0');
+      var s = Math.floor(remaining / 1000);
+      var vals = { days: Math.floor(s / 86400), hours: pad(Math.floor(s / 3600) % 24), minutes: pad(Math.floor(s / 60) % 60), seconds: pad(s % 60) };
+      $.each(vals, function (unit, v) {
+        if (last[unit] === v) return;
+        last[unit] = v;
+        var $el = $cd.find('[data-unit="' + unit + '"]').text(v);
+        if (!reduceMotion) { $el.removeClass('tick'); void $el[0].offsetWidth; $el.addClass('tick'); }
+      });
     }
-    updateCountdown();
-    setInterval(updateCountdown, 1000);
-    const progress = document.querySelector('.read-progress');
-    let progressScheduled = false;
-    function updateProgress() {
-      const maxScroll = document.documentElement.scrollHeight - innerHeight;
-      progress.style.width = `${maxScroll > 0 ? Math.min(100, scrollY / maxScroll * 100) : 100}%`;
-      progressScheduled = false;
-    }
-    addEventListener('scroll', () => {
-      if (!progressScheduled) { progressScheduled = true; requestAnimationFrame(updateProgress); }
-    }, { passive: true });
-    addEventListener('resize', updateProgress);
-    updateProgress();
+    var timer = setInterval(tick, 1000);
+    tick();
 
-    const totalOutput = document.getElementById('score-total');
-    const undo = document.getElementById('score-undo');
-    const reset = document.getElementById('score-reset');
-    const entries = [];
-    function renderTotal() {
-      const total = entries.reduce((sum, points) => sum + points, 0);
-      totalOutput.innerHTML = `<small>Total</small>${total}`;
-      undo.disabled = reset.disabled = entries.length === 0;
-    }
-    document.getElementById('score-buttons').addEventListener('click', event => {
-      const button = event.target.closest('button[data-points]');
-      if (!button) return;
-      entries.push(Number(button.dataset.points));
-      renderTotal();
+    // Smooth scrolling
+    $('a[href^="#"]').on('click', function (e) {
+      var target = $(this.hash);
+      if (!target.length) return;
+      e.preventDefault();
+      var top = target.offset().top - 64;
+      if (reduceMotion) { window.scrollTo(0, top); } else { $('html, body').stop().animate({ scrollTop: top }, 600); }
+      history.replaceState(null, '', this.hash);
     });
-    undo.addEventListener('click', () => { entries.pop(); renderTotal(); });
-    reset.addEventListener('click', () => { entries.length = 0; renderTotal(); });
 
-    const jumpLinks = [...document.querySelectorAll('.jump-links a')];
-    const sections = [...document.querySelectorAll('section[id], .game-title[id]')];
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver(changes => {
-        for (const change of changes) {
-          if (!change.isIntersecting) continue;
-          for (const link of jumpLinks) {
-            const active = link.hash === `#${change.target.id}`;
-            link.classList.toggle('is-active', active);
-            if (active) link.setAttribute('aria-current', 'location');
-            else link.removeAttribute('aria-current');
-          }
-        }
-      }, { rootMargin: '-15% 0px -70% 0px' });
-      sections.forEach(section => observer.observe(section));
+    // Progress bar and active section
+    var $progress = $('.read-progress');
+    var $nav = $('.nav-links a[href^="#"]');
+    var sections = $nav.map(function () { return $(this.hash)[0]; }).get();
+    var ticking = false;
+    function onScroll() {
+      var max = $(document).height() - $(window).height();
+      $progress.css('width', (max > 0 ? Math.min(100, $(window).scrollTop() / max * 100) : 100) + '%');
+      var pos = $(window).scrollTop() + 120;
+      var current = null;
+      $.each(sections, function (_, el) { if (el && $(el).offset().top <= pos) current = el.id; });
+      $nav.each(function () {
+        var on = this.hash === '#' + current;
+        $(this).toggleClass('is-active', on);
+        if (on) { $(this).attr('aria-current', 'location'); } else { $(this).removeAttr('aria-current'); }
+      });
+      ticking = false;
     }
+    $(window).on('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } });
+    onScroll();
+
+    // FAQ accordion
+    $('.faq-q').on('click', function () {
+      var $btn = $(this);
+      var open = $btn.attr('aria-expanded') === 'true';
+      var $panel = $btn.next('.faq-a');
+      $btn.attr('aria-expanded', String(!open));
+      if (open) {
+        $panel.stop(true, true).slideUp(reduceMotion ? 0 : 220, function () { $panel.attr('hidden', true); });
+      } else {
+        $panel.removeAttr('hidden').hide().stop(true, true).slideDown(reduceMotion ? 0 : 220);
+      }
+    });
+  });
   </script>
 </body>
 </html>
